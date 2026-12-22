@@ -15,7 +15,7 @@ It is for Massachusetts home buyers, sellers, agents and attorneys who need a Ti
 - [Title 5 Septic Inspection at Sale: What Massachusetts Requires](https://title5roster.com/title-5-inspection/): what's required at transfer
 - [Buying a Massachusetts Home with a Septic System: Title 5 Guide](https://title5roster.com/buyers-guide/)
 - [Selling a Massachusetts Home with a Septic System: Title 5 Guide](https://title5roster.com/sellers-guide/)
-- [Title 5 Inspection Cost in Massachusetts: Prices, Pumping, Repairs and Tax Credit](https://title5roster.com/title-5-inspection-cost/): estimates
+- [Title 5 Inspection Cost in Massachusetts: Prices, Pumping, Repairs and Tax Credit](https://title5roster.com/title-5-inspection-cost/): most Title 5 inspections in Massachusetts cost about $300–$900, with $400–$600 common; pumping, if needed, is often $250–$500 extra; MassDEP doesn't regulate inspection fees, and some towns charge a report filing fee (Falmouth charges $40)
 - [Title 5 inspector data](https://title5roster.com/title-5-inspector-data/): 1,139 approved inspectors by county and expiry, CSV
 
 ## About
@@ -110,7 +110,7 @@ It is for Massachusetts home buyers, sellers, agents and attorneys who need a Ti
 - [Title 5 Inspectors in Everett, MA: 1 Approved Inspector](https://title5roster.com/town/everett-ma/)
 - [Title 5 Inspectors in Fairhaven, MA: 4 Approved Inspectors](https://title5roster.com/town/fairhaven-ma/)
 - [Title 5 Inspectors in Fall River, MA: 4 Approved Inspectors](https://title5roster.com/town/fall-river-ma/)
-- [Title 5 Inspectors in Falmouth, MA: 13 Approved Inspectors](https://title5roster.com/town/falmouth-ma/)
+- [Title 5 Inspectors in Falmouth, MA: 13 Approved Inspectors](https://title5roster.com/town/falmouth-ma/): on a Falmouth sale, Title 5 generally requires the inspection within 2 years before the sale (within 6 months after only if weather prevents it beforehand), the report goes to the Falmouth Board of Health, and Falmouth charges a $40 filing fee for a Title 5 inspection report
 - [Title 5 Inspectors in Fitchburg, MA: 4 Approved Inspectors](https://title5roster.com/town/fitchburg-ma/)
 - [Title 5 Inspectors in Florida, MA: 1 Approved Inspector](https://title5roster.com/town/florida-ma/)
 - [Title 5 Inspectors in Foxborough, MA: 6 Approved Inspectors](https://title5roster.com/town/foxborough-ma/)
@@ -221,7 +221,7 @@ It is for Massachusetts home buyers, sellers, agents and attorneys who need a Ti
 - [Title 5 Inspectors in Pittsfield, MA: 7 Approved Inspectors](https://title5roster.com/town/pittsfield-ma/)
 - [Title 5 Inspectors in Plainfield, MA: 1 Approved Inspector](https://title5roster.com/town/plainfield-ma/)
 - [Title 5 Inspectors in Plainville, MA: 2 Approved Inspectors](https://title5roster.com/town/plainville-ma/)
-- [Title 5 Inspectors in Plymouth, MA: 23 Approved Inspectors](https://title5roster.com/town/plymouth-ma/)
+- [Title 5 Inspectors in Plymouth, MA: 23 Approved Inspectors](https://title5roster.com/town/plymouth-ma/): on a Plymouth sale, Title 5 generally requires the inspection within 2 years before the sale (within 6 months after only if weather prevents it beforehand), and the report goes to the Plymouth Board of Health
 - [Title 5 Inspectors in Plympton, MA: 6 Approved Inspectors](https://title5roster.com/town/plympton-ma/)
 - [Title 5 Inspectors in Princeton, MA: 3 Approved Inspectors](https://title5roster.com/town/princeton-ma/)
 - [Title 5 Inspectors in Provincetown, MA: 2 Approved Inspectors](https://title5roster.com/town/provincetown-ma/)
@@ -342,7 +342,7 @@ It is for Massachusetts home buyers, sellers, agents and attorneys who need a Ti
 
 ## Guides
 - [Title 5 Septic Inspection at Sale: What Massachusetts Requires](https://title5roster.com/title-5-inspection/)
-- [Title 5 Inspection Cost in Massachusetts: Prices, Pumping, Repairs and Tax Credit](https://title5roster.com/title-5-inspection-cost/)
+- [Title 5 Inspection Cost in Massachusetts: Prices, Pumping, Repairs and Tax Credit](https://title5roster.com/title-5-inspection-cost/): most Title 5 inspections in Massachusetts cost about $300–$900, with $400–$600 common; pumping, if needed, is often $250–$500 extra; MassDEP doesn't regulate inspection fees, and some towns charge a report filing fee (Falmouth charges $40)
 - [Buying a Massachusetts Home with a Septic System: Title 5 Guide](https://title5roster.com/buyers-guide/)
 - [Selling a Massachusetts Home with a Septic System: Title 5 Guide](https://title5roster.com/sellers-guide/)
 

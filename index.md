@@ -20,3 +20,4 @@ The homepage sample is labeled "Highly rated on Google." It includes only inspec
 * [Buyer's guide](https://title5roster.com/buyers-guide/)
 * [Seller's guide](https://title5roster.com/sellers-guide/)
 * [Cost estimates](https://title5roster.com/title-5-inspection-cost/)
+* [All Title 5 guides](https://title5roster.com/guides/)
