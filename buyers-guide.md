@@ -11,7 +11,7 @@ canonical: https://title5roster.com/buyers-guide/
 Reviewed by Title 5 Roster staff
 
 1. **Ask for the report early.** You are entitled to a copy. Check it's on the MassDEP form and signed by an approved inspector (verify on the [NEIWPCC list](https://neiwpcc.org/our-programs/wastewater/mass-title-5/listings-of-approved-system-inspectors-and-soil-evaluators/) or [our town pages](https://title5roster.com/towns/)).
-2. **Check the date.** It must be within 2 years before closing, or 3 with annual pumping records.
+2. **Check the date.** It must be within 2 years before closing, or within 6 months after the sale if weather prevents the inspection beforehand. The 3-year window for a system pumped every year applies only to a foreclosure, a levy of execution or a bankruptcy sale.
 3. **Read the result.** A conditional pass lists components to fix. A failure means an upgrade within 2 years.
 4. **Negotiate.** Repair before closing, a price credit, or an escrow holdback are common. Get quotes before you agree on amounts.
 5. **Understand the limits.** A pass describes the system on inspection day. If you plan to add bedrooms, a new inspection and possibly an upgrade may be needed.

@@ -8,11 +8,11 @@ canonical: https://title5roster.com/town/mansfield-ma/
 
 # Title 5 septic inspectors in Mansfield, MA
 
-**Quick answer:** Selling a home with a septic system in Mansfield? Title 5 generally requires an inspection by a MassDEP-approved System Inspector within 2 years before the sale (3 years if the system was pumped every year), and the report goes to the Mansfield Board of Health. Title 5 Roster lists 7 approved inspectors with a Mansfield address (5 listings) and 102 more listings elsewhere in Bristol County. Published 2026 estimates put the inspection alone at $300–$900; pumping is often extra.
+**Quick answer:** Selling a home with a septic system in Mansfield? Title 5 generally requires an inspection by a MassDEP-approved System Inspector within 2 years before the sale, or within 6 months after the sale if weather prevents the inspection beforehand, and the report goes to the Mansfield Board of Health. The 3-year window for a system pumped every year applies only to a foreclosure, a levy of execution or a bankruptcy sale. Title 5 Roster lists 7 approved inspectors with a Mansfield address (5 listings) and 102 more listings elsewhere in Bristol County. Published 2026 estimates put the inspection alone at $300–$900; pumping is often extra.
 
 **7 MassDEP-approved System Inspectors** list a Mansfield address on NEIWPCC's 10/2/2026 list, grouped into 5 listings. Inspectors often work across a region, so the Bristol County inspectors below may also cover Mansfield. Ask each one about availability and price.
 
-Selling a home with a septic system in Mansfield? Title 5 generally requires an inspection within 2 years before the sale (3 years if the system was pumped every year), and the report goes to the Mansfield Board of Health ([Mass.gov](https://www.mass.gov/guides/buying-or-selling-property-with-a-septic-system)). Local bylaws can add rules, so check with the Mansfield Board of Health.
+Selling a home with a septic system in Mansfield? Title 5 generally requires an inspection within 2 years before the sale, or within 6 months after the sale if weather prevents the inspection beforehand, and the report goes to the Mansfield Board of Health ([Mass.gov](https://www.mass.gov/guides/buying-or-selling-property-with-a-septic-system)). The 3-year window for a system pumped every year applies only to a foreclosure, a levy of execution or a bankruptcy sale. Local bylaws can add rules, so check with the Mansfield Board of Health.
 
 ## Which Title 5 inspectors are based in Mansfield, MA? (5)
 
@@ -1581,7 +1581,7 @@ Get free quotes: https://title5roster.com/quotes/ connects you with up to 3 near
 
 **Do I need a Title 5 inspection to sell a house in Mansfield, MA?**
 
-Title 5 generally requires an inspection within 2 years before the sale (3 years if the system was pumped every year), and the report goes to the Mansfield Board of Health ([Mass.gov](https://www.mass.gov/guides/buying-or-selling-property-with-a-septic-system)). Local bylaws can add rules, so check with the Mansfield Board of Health.
+Title 5 generally requires an inspection within 2 years before the sale, or within 6 months after the sale if weather prevents the inspection beforehand, and the report goes to the Mansfield Board of Health ([Mass.gov](https://www.mass.gov/guides/buying-or-selling-property-with-a-septic-system)). The 3-year window for a system pumped every year applies only to a foreclosure, a levy of execution or a bankruptcy sale. Local bylaws can add rules, so check with the Mansfield Board of Health.
 
 **How many approved Title 5 inspectors are in Mansfield?**
 

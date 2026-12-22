@@ -8,11 +8,11 @@ canonical: https://title5roster.com/town/holland-ma/
 
 # Title 5 septic inspectors in Holland, MA
 
-**Quick answer:** Selling a home with a septic system in Holland? Title 5 generally requires an inspection by a MassDEP-approved System Inspector within 2 years before the sale (3 years if the system was pumped every year), and the report goes to the Holland Board of Health. Title 5 Roster lists 1 approved inspector with a Holland address and 48 more listings elsewhere in Hampden County. Published 2026 estimates put the inspection alone at $300–$900; pumping is often extra.
+**Quick answer:** Selling a home with a septic system in Holland? Title 5 generally requires an inspection by a MassDEP-approved System Inspector within 2 years before the sale, or within 6 months after the sale if weather prevents the inspection beforehand, and the report goes to the Holland Board of Health. The 3-year window for a system pumped every year applies only to a foreclosure, a levy of execution or a bankruptcy sale. Title 5 Roster lists 1 approved inspector with a Holland address and 48 more listings elsewhere in Hampden County. Published 2026 estimates put the inspection alone at $300–$900; pumping is often extra.
 
 **1 MassDEP-approved System Inspector** lists a Holland address on NEIWPCC's 10/2/2026 list. Inspectors often work across a region, so the Hampden County inspectors below may also cover Holland. Ask each one about availability and price.
 
-Selling a home with a septic system in Holland? Title 5 generally requires an inspection within 2 years before the sale (3 years if the system was pumped every year), and the report goes to the Holland Board of Health ([Mass.gov](https://www.mass.gov/guides/buying-or-selling-property-with-a-septic-system)). Local bylaws can add rules, so check with the Holland Board of Health.
+Selling a home with a septic system in Holland? Title 5 generally requires an inspection within 2 years before the sale, or within 6 months after the sale if weather prevents the inspection beforehand, and the report goes to the Holland Board of Health ([Mass.gov](https://www.mass.gov/guides/buying-or-selling-property-with-a-septic-system)). The 3-year window for a system pumped every year applies only to a foreclosure, a levy of execution or a bankruptcy sale. Local bylaws can add rules, so check with the Holland Board of Health.
 
 ## Which Title 5 inspectors are based in Holland, MA? (1)
 
@@ -748,7 +748,7 @@ Get free quotes: https://title5roster.com/quotes/ connects you with up to 3 near
 
 **Do I need a Title 5 inspection to sell a house in Holland, MA?**
 
-Title 5 generally requires an inspection within 2 years before the sale (3 years if the system was pumped every year), and the report goes to the Holland Board of Health ([Mass.gov](https://www.mass.gov/guides/buying-or-selling-property-with-a-septic-system)). Local bylaws can add rules, so check with the Holland Board of Health.
+Title 5 generally requires an inspection within 2 years before the sale, or within 6 months after the sale if weather prevents the inspection beforehand, and the report goes to the Holland Board of Health ([Mass.gov](https://www.mass.gov/guides/buying-or-selling-property-with-a-septic-system)). The 3-year window for a system pumped every year applies only to a foreclosure, a levy of execution or a bankruptcy sale. Local bylaws can add rules, so check with the Holland Board of Health.
 
 **How many approved Title 5 inspectors are in Holland?**
 

@@ -8,7 +8,7 @@ canonical: https://title5roster.com/county/suffolk/
 
 # Title 5 septic inspectors in Suffolk County, MA
 
-**Quick answer:** Title 5 Roster lists 5 MassDEP-approved System Inspectors (5 listings) with an address in 2 towns in Suffolk County, from NEIWPCC's 10/2/2026 list. Inspectors often work across a region. Title 5 generally requires an inspection within 2 years before a sale (3 years with annual pumping), and the report goes to the local Board of Health.
+**Quick answer:** Title 5 Roster lists 5 MassDEP-approved System Inspectors (5 listings) with an address in 2 towns in Suffolk County, from NEIWPCC's 10/2/2026 list. Inspectors often work across a region. Title 5 generally requires an inspection within 2 years before a sale, or within 6 months after the sale if weather prevents the inspection beforehand, and the report goes to the local Board of Health. The 3-year window for a system pumped every year applies only to a foreclosure, a levy of execution or a bankruptcy sale.
 
 5 approved System Inspectors (5 listings) list an address in 2 Suffolk County towns.
 
@@ -101,7 +101,7 @@ Title 5 Roster lists 5 MassDEP-approved System Inspectors (5 listings) with an a
 
 **Do I need a Title 5 inspection to sell a house in Suffolk County?**
 
-Title 5 generally requires an inspection within 2 years before a sale (3 years with annual pumping), and the report goes to the local Board of Health ([Mass.gov](https://www.mass.gov/guides/buying-or-selling-property-with-a-septic-system)). Local bylaws can add rules, so check with the town's Board of Health.
+Title 5 generally requires an inspection within 2 years before a sale, or within 6 months after the sale if weather prevents the inspection beforehand, and the report goes to the local Board of Health ([Mass.gov](https://www.mass.gov/guides/buying-or-selling-property-with-a-septic-system)). The 3-year window for a system pumped every year applies only to a foreclosure, a levy of execution or a bankruptcy sale. Local bylaws can add rules, so check with the town's Board of Health.
 
 **Which Suffolk County towns have the most approved inspectors?**
 

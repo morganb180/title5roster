@@ -14,9 +14,9 @@ Title 5 of the Massachusetts State Environmental Code (310 CMR 15.000) governs s
 
 ## What does Title 5 require when a home is sold?
 
-Most sales need a Title 5 inspection by a MassDEP-approved System Inspector within 2 years before the sale (valid 3 years with annual pumping records), reported on the MassDEP form within 30 days.
+Most sales need a Title 5 inspection by a MassDEP-approved System Inspector within 2 years before the sale, or within 6 months after the sale if weather prevents the inspection beforehand, reported on the MassDEP form within 30 days.
 
-* An inspection **within 2 years before** the sale. It stays valid **3 years** if the system was pumped every year and the report includes the records.
+* An inspection **within 2 years before** the sale. The 3-year window for a system pumped every year applies only to a foreclosure, a levy of execution or a bankruptcy sale.
 * If weather prevents inspection, it can happen **up to 6 months after** the transfer, if the seller notifies the buyer in writing.
 * The inspector must use the MassDEP form and submit the report within **30 days**, usually to the local Board of Health. The buyer gets a copy.
 * One inspection covers multiple sales within its 2-year window.
@@ -54,7 +54,7 @@ Contact your regional MassDEP office's Title 5 staff. Suspected falsified report
 
 **How long is a Title 5 inspection good for?**
 
-Generally 2 years for a sale. It stays valid for 3 years if the system was pumped at least once a year and the report includes the pumping records.
+Generally 2 years for a sale. The 3-year window for a system pumped every year applies only to a foreclosure, a levy of execution or a bankruptcy sale.
 
 **Who pays for the Title 5 inspection?**
 

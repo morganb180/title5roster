@@ -12,7 +12,7 @@ Reviewed by Title 5 Roster staff
 
 1. **Confirm you need one.** Most sales do; see [exemptions](https://title5roster.com/title-5-inspection/).
 2. **Hire a MassDEP-approved System Inspector.** Only approved inspectors' reports count. [Find one by town](https://title5roster.com/towns/).
-3. **Inspect early.** Inspecting before listing gives you time to handle a conditional pass or failure. The report is good for 2 years (3 with annual pumping).
+3. **Inspect early.** Inspecting before listing gives you time to handle a conditional pass or failure. The report is good for 2 years. The 3-year window for a system pumped every year applies only to a foreclosure, a levy of execution or a bankruptcy sale.
 4. **Gather records:** pumping receipts, the system's as-built plan from the Board of Health, and past inspections.
 5. **Plan for winter.** If frozen ground prevents inspection, you can inspect up to 6 months after closing but must notify the buyer in writing.
 6. **Give the buyer a copy.** The inspector files the report with the Board of Health within 30 days.

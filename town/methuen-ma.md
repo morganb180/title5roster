@@ -8,11 +8,11 @@ canonical: https://title5roster.com/town/methuen-ma/
 
 # Title 5 septic inspectors in Methuen, MA
 
-**Quick answer:** Selling a home with a septic system in Methuen? Title 5 generally requires an inspection by a MassDEP-approved System Inspector within 2 years before the sale (3 years if the system was pumped every year), and the report goes to the Methuen Board of Health. Title 5 Roster lists 5 approved inspectors with a Methuen address and 69 more listings elsewhere in Essex County. Published 2026 estimates put the inspection alone at $300–$900; pumping is often extra.
+**Quick answer:** Selling a home with a septic system in Methuen? Title 5 generally requires an inspection by a MassDEP-approved System Inspector within 2 years before the sale, or within 6 months after the sale if weather prevents the inspection beforehand, and the report goes to the Methuen Board of Health. The 3-year window for a system pumped every year applies only to a foreclosure, a levy of execution or a bankruptcy sale. Title 5 Roster lists 5 approved inspectors with a Methuen address and 69 more listings elsewhere in Essex County. Published 2026 estimates put the inspection alone at $300–$900; pumping is often extra.
 
 **5 MassDEP-approved System Inspectors** list a Methuen address on NEIWPCC's 10/2/2026 list. Inspectors often work across a region, so the Essex County inspectors below may also cover Methuen. Ask each one about availability and price.
 
-Selling a home with a septic system in Methuen? Title 5 generally requires an inspection within 2 years before the sale (3 years if the system was pumped every year), and the report goes to the Methuen Board of Health ([Mass.gov](https://www.mass.gov/guides/buying-or-selling-property-with-a-septic-system)). Local bylaws can add rules, so check with the Methuen Board of Health.
+Selling a home with a septic system in Methuen? Title 5 generally requires an inspection within 2 years before the sale, or within 6 months after the sale if weather prevents the inspection beforehand, and the report goes to the Methuen Board of Health ([Mass.gov](https://www.mass.gov/guides/buying-or-selling-property-with-a-septic-system)). The 3-year window for a system pumped every year applies only to a foreclosure, a levy of execution or a bankruptcy sale. Local bylaws can add rules, so check with the Methuen Board of Health.
 
 ## Which Title 5 inspectors are based in Methuen, MA? (5)
 
@@ -1107,7 +1107,7 @@ Get free quotes: https://title5roster.com/quotes/ connects you with up to 3 near
 
 **Do I need a Title 5 inspection to sell a house in Methuen, MA?**
 
-Title 5 generally requires an inspection within 2 years before the sale (3 years if the system was pumped every year), and the report goes to the Methuen Board of Health ([Mass.gov](https://www.mass.gov/guides/buying-or-selling-property-with-a-septic-system)). Local bylaws can add rules, so check with the Methuen Board of Health.
+Title 5 generally requires an inspection within 2 years before the sale, or within 6 months after the sale if weather prevents the inspection beforehand, and the report goes to the Methuen Board of Health ([Mass.gov](https://www.mass.gov/guides/buying-or-selling-property-with-a-septic-system)). The 3-year window for a system pumped every year applies only to a foreclosure, a levy of execution or a bankruptcy sale. Local bylaws can add rules, so check with the Methuen Board of Health.
 
 **How many approved Title 5 inspectors are in Methuen?**
 
