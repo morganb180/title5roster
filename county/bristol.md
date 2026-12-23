@@ -14,6 +14,8 @@ canonical: https://title5roster.com/county/bristol/
 
 Towns: [Acushnet](https://title5roster.com/town/acushnet-ma/) (4) · [Attleboro](https://title5roster.com/town/attleboro-ma/) (10) · [Berkley](https://title5roster.com/town/berkley-ma/) (4) · [Dartmouth](https://title5roster.com/town/dartmouth-ma/) (3) · [Dighton](https://title5roster.com/town/dighton-ma/) (4) · [Easton](https://title5roster.com/town/easton-ma/) (8) · [Fairhaven](https://title5roster.com/town/fairhaven-ma/) (4) · [Fall River](https://title5roster.com/town/fall-river-ma/) (4) · [Freetown](https://title5roster.com/town/freetown-ma/) (7) · [Mansfield](https://title5roster.com/town/mansfield-ma/) (5) · [New Bedford](https://title5roster.com/town/new-bedford-ma/) (6) · [North Attleborough](https://title5roster.com/town/north-attleborough-ma/) (6) · [Norton](https://title5roster.com/town/norton-ma/) (6) · [Raynham](https://title5roster.com/town/raynham-ma/) (1) · [Rehoboth](https://title5roster.com/town/rehoboth-ma/) (7) · [Seekonk](https://title5roster.com/town/seekonk-ma/) (3) · [Somerset](https://title5roster.com/town/somerset-ma/) (3) · [Swansea](https://title5roster.com/town/swansea-ma/) (5) · [Taunton](https://title5roster.com/town/taunton-ma/) (8) · [Westport](https://title5roster.com/town/westport-ma/) (9)
 
+**Title 5 homeowner guides:** [All Title 5 guides](https://title5roster.com/guides/) · [Title 5 inspection explained](https://title5roster.com/title-5-inspection/) · [Title 5 inspection cost](https://title5roster.com/title-5-inspection-cost/) · [Seller's guide](https://title5roster.com/sellers-guide/) · [Buyer's guide](https://title5roster.com/buyers-guide/)
+
 ## Acushnet
 
 ✔ MassDEP-approved System Inspector
@@ -1427,4 +1429,4 @@ We don't have county-specific price data. Published 2026 estimates put the inspe
 
 ## Title 5 guides
 
-[Title 5 explained](https://title5roster.com/title-5-inspection/) · [Seller's guide](https://title5roster.com/sellers-guide/) · [Buyer's guide](https://title5roster.com/buyers-guide/) · [Inspection cost](https://title5roster.com/title-5-inspection-cost/)
+[All Title 5 guides](https://title5roster.com/guides/) · [Title 5 explained](https://title5roster.com/title-5-inspection/) · [Seller's guide](https://title5roster.com/sellers-guide/) · [Buyer's guide](https://title5roster.com/buyers-guide/) · [Inspection cost](https://title5roster.com/title-5-inspection-cost/)

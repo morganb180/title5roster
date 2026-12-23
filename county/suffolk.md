@@ -14,6 +14,8 @@ canonical: https://title5roster.com/county/suffolk/
 
 Towns: [Boston](https://title5roster.com/town/boston-ma/) (4) · [Chelsea](https://title5roster.com/town/chelsea-ma/) (1)
 
+**Title 5 homeowner guides:** [All Title 5 guides](https://title5roster.com/guides/) · [Title 5 inspection explained](https://title5roster.com/title-5-inspection/) · [Title 5 inspection cost](https://title5roster.com/title-5-inspection-cost/) · [Seller's guide](https://title5roster.com/sellers-guide/) · [Buyer's guide](https://title5roster.com/buyers-guide/)
+
 ## Boston
 
 ✔ MassDEP-approved System Inspector
@@ -117,4 +119,4 @@ We don't have county-specific price data. Published 2026 estimates put the inspe
 
 ## Title 5 guides
 
-[Title 5 explained](https://title5roster.com/title-5-inspection/) · [Seller's guide](https://title5roster.com/sellers-guide/) · [Buyer's guide](https://title5roster.com/buyers-guide/) · [Inspection cost](https://title5roster.com/title-5-inspection-cost/)
+[All Title 5 guides](https://title5roster.com/guides/) · [Title 5 explained](https://title5roster.com/title-5-inspection/) · [Seller's guide](https://title5roster.com/sellers-guide/) · [Buyer's guide](https://title5roster.com/buyers-guide/) · [Inspection cost](https://title5roster.com/title-5-inspection-cost/)

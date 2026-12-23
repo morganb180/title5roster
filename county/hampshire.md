@@ -14,6 +14,8 @@ canonical: https://title5roster.com/county/hampshire/
 
 Towns: [Belchertown](https://title5roster.com/town/belchertown-ma/) (4) · [Chesterfield](https://title5roster.com/town/chesterfield-ma/) (3) · [Goshen](https://title5roster.com/town/goshen-ma/) (1) · [Granby](https://title5roster.com/town/granby-ma/) (6) · [Hadley](https://title5roster.com/town/hadley-ma/) (4) · [Plainfield](https://title5roster.com/town/plainfield-ma/) (1) · [South Hadley](https://title5roster.com/town/south-hadley-ma/) (1) · [Southampton](https://title5roster.com/town/southampton-ma/) (7) · [Ware](https://title5roster.com/town/ware-ma/) (4) · [Westhampton](https://title5roster.com/town/westhampton-ma/) (2) · [Worthington](https://title5roster.com/town/worthington-ma/) (1)
 
+**Title 5 homeowner guides:** [All Title 5 guides](https://title5roster.com/guides/) · [Title 5 inspection explained](https://title5roster.com/title-5-inspection/) · [Title 5 inspection cost](https://title5roster.com/title-5-inspection-cost/) · [Seller's guide](https://title5roster.com/sellers-guide/) · [Buyer's guide](https://title5roster.com/buyers-guide/)
+
 ## Belchertown
 
 ✔ MassDEP-approved System Inspector
@@ -490,4 +492,4 @@ We don't have county-specific price data. Published 2026 estimates put the inspe
 
 ## Title 5 guides
 
-[Title 5 explained](https://title5roster.com/title-5-inspection/) · [Seller's guide](https://title5roster.com/sellers-guide/) · [Buyer's guide](https://title5roster.com/buyers-guide/) · [Inspection cost](https://title5roster.com/title-5-inspection-cost/)
+[All Title 5 guides](https://title5roster.com/guides/) · [Title 5 explained](https://title5roster.com/title-5-inspection/) · [Seller's guide](https://title5roster.com/sellers-guide/) · [Buyer's guide](https://title5roster.com/buyers-guide/) · [Inspection cost](https://title5roster.com/title-5-inspection-cost/)

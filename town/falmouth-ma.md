@@ -28,6 +28,8 @@ Selling a home with a septic system in Falmouth? Title 5 generally requires an i
 
 [Get free quotes](https://title5roster.com/quotes/): we connect you with up to 3 nearby MassDEP-approved Title 5 inspectors, and they contact you directly.
 
+**Title 5 homeowner guides:** [All Title 5 guides](https://title5roster.com/guides/) · [Title 5 inspection explained](https://title5roster.com/title-5-inspection/) · [Title 5 inspection cost](https://title5roster.com/title-5-inspection-cost/) · [Seller's guide](https://title5roster.com/sellers-guide/) · [Buyer's guide](https://title5roster.com/buyers-guide/)
+
 ## Which Title 5 inspectors are based in Falmouth, MA? (13)
 
 13 MassDEP-approved System Inspectors list a Falmouth address on NEIWPCC's 10/2/2026 list.
@@ -1819,4 +1821,4 @@ Listings here come from [NEIWPCC's list of MassDEP-approved System Inspectors](h
 
 ## Title 5 guides
 
-[Title 5 explained](https://title5roster.com/title-5-inspection/) · [Seller's guide](https://title5roster.com/sellers-guide/) · [Buyer's guide](https://title5roster.com/buyers-guide/) · [Inspection cost](https://title5roster.com/title-5-inspection-cost/)
+[All Title 5 guides](https://title5roster.com/guides/) · [Title 5 explained](https://title5roster.com/title-5-inspection/) · [Seller's guide](https://title5roster.com/sellers-guide/) · [Buyer's guide](https://title5roster.com/buyers-guide/) · [Inspection cost](https://title5roster.com/title-5-inspection-cost/)

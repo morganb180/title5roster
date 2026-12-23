@@ -14,6 +14,8 @@ canonical: https://title5roster.com/county/franklin/
 
 Towns: [Ashfield](https://title5roster.com/town/ashfield-ma/) (4) · [Colrain](https://title5roster.com/town/colrain-ma/) (2) · [Deerfield](https://title5roster.com/town/deerfield-ma/) (5) · [Gill](https://title5roster.com/town/gill-ma/) (2) · [Leverett](https://title5roster.com/town/leverett-ma/) (1) · [Montague](https://title5roster.com/town/montague-ma/) (3) · [Northfield](https://title5roster.com/town/northfield-ma/) (2) · [Orange](https://title5roster.com/town/orange-ma/) (5) · [Rowe](https://title5roster.com/town/rowe-ma/) (1) · [Warwick](https://title5roster.com/town/warwick-ma/) (2)
 
+**Title 5 homeowner guides:** [All Title 5 guides](https://title5roster.com/guides/) · [Title 5 inspection explained](https://title5roster.com/title-5-inspection/) · [Title 5 inspection cost](https://title5roster.com/title-5-inspection-cost/) · [Seller's guide](https://title5roster.com/sellers-guide/) · [Buyer's guide](https://title5roster.com/buyers-guide/)
+
 ## Ashfield
 
 ✔ MassDEP-approved System Inspector
@@ -406,4 +408,4 @@ We don't have county-specific price data. Published 2026 estimates put the inspe
 
 ## Title 5 guides
 
-[Title 5 explained](https://title5roster.com/title-5-inspection/) · [Seller's guide](https://title5roster.com/sellers-guide/) · [Buyer's guide](https://title5roster.com/buyers-guide/) · [Inspection cost](https://title5roster.com/title-5-inspection-cost/)
+[All Title 5 guides](https://title5roster.com/guides/) · [Title 5 explained](https://title5roster.com/title-5-inspection/) · [Seller's guide](https://title5roster.com/sellers-guide/) · [Buyer's guide](https://title5roster.com/buyers-guide/) · [Inspection cost](https://title5roster.com/title-5-inspection-cost/)

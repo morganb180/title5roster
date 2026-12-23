@@ -14,6 +14,8 @@ canonical: https://title5roster.com/county/hampden/
 
 Towns: [Agawam](https://title5roster.com/town/agawam-ma/) (3) · [Brimfield](https://title5roster.com/town/brimfield-ma/) (3) · [Chester](https://title5roster.com/town/chester-ma/) (1) · [Chicopee](https://title5roster.com/town/chicopee-ma/) (2) · [East Longmeadow](https://title5roster.com/town/east-longmeadow-ma/) (1) · [Hampden](https://title5roster.com/town/hampden-ma/) (1) · [Holland](https://title5roster.com/town/holland-ma/) (1) · [Holyoke](https://title5roster.com/town/holyoke-ma/) (1) · [Ludlow](https://title5roster.com/town/ludlow-ma/) (8) · [Monson](https://title5roster.com/town/monson-ma/) (2) · [Palmer](https://title5roster.com/town/palmer-ma/) (4) · [Southwick](https://title5roster.com/town/southwick-ma/) (7) · [Springfield](https://title5roster.com/town/springfield-ma/) (6) · [Wales](https://title5roster.com/town/wales-ma/) (1) · [Westfield](https://title5roster.com/town/westfield-ma/) (5) · [Wilbraham](https://title5roster.com/town/wilbraham-ma/) (3)
 
+**Title 5 homeowner guides:** [All Title 5 guides](https://title5roster.com/guides/) · [Title 5 inspection explained](https://title5roster.com/title-5-inspection/) · [Title 5 inspection cost](https://title5roster.com/title-5-inspection-cost/) · [Seller's guide](https://title5roster.com/sellers-guide/) · [Buyer's guide](https://title5roster.com/buyers-guide/)
+
 ## Agawam
 
 ✔ MassDEP-approved System Inspector
@@ -694,4 +696,4 @@ We don't have county-specific price data. Published 2026 estimates put the inspe
 
 ## Title 5 guides
 
-[Title 5 explained](https://title5roster.com/title-5-inspection/) · [Seller's guide](https://title5roster.com/sellers-guide/) · [Buyer's guide](https://title5roster.com/buyers-guide/) · [Inspection cost](https://title5roster.com/title-5-inspection-cost/)
+[All Title 5 guides](https://title5roster.com/guides/) · [Title 5 explained](https://title5roster.com/title-5-inspection/) · [Seller's guide](https://title5roster.com/sellers-guide/) · [Buyer's guide](https://title5roster.com/buyers-guide/) · [Inspection cost](https://title5roster.com/title-5-inspection-cost/)

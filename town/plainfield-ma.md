@@ -14,6 +14,8 @@ canonical: https://title5roster.com/town/plainfield-ma/
 
 Selling a home with a septic system in Plainfield? Title 5 generally requires an inspection within 2 years before the sale, or within 6 months after the sale if weather prevents the inspection beforehand, and the report goes to the Plainfield Board of Health ([Mass.gov](https://www.mass.gov/guides/buying-or-selling-property-with-a-septic-system)). The 3-year window for a system pumped every year applies only to a foreclosure, a levy of execution or a bankruptcy sale. Local bylaws can add rules, so check with the Plainfield Board of Health.
 
+**Title 5 homeowner guides:** [All Title 5 guides](https://title5roster.com/guides/) · [Title 5 inspection explained](https://title5roster.com/title-5-inspection/) · [Title 5 inspection cost](https://title5roster.com/title-5-inspection-cost/) · [Seller's guide](https://title5roster.com/sellers-guide/) · [Buyer's guide](https://title5roster.com/buyers-guide/)
+
 ## Which Title 5 inspectors are based in Plainfield, MA? (1)
 
 1 MassDEP-approved System Inspector lists a Plainfield address on NEIWPCC's 10/2/2026 list.
@@ -544,4 +546,4 @@ Listings here come from [NEIWPCC's list of MassDEP-approved System Inspectors](h
 
 ## Title 5 guides
 
-[Title 5 explained](https://title5roster.com/title-5-inspection/) · [Seller's guide](https://title5roster.com/sellers-guide/) · [Buyer's guide](https://title5roster.com/buyers-guide/) · [Inspection cost](https://title5roster.com/title-5-inspection-cost/)
+[All Title 5 guides](https://title5roster.com/guides/) · [Title 5 explained](https://title5roster.com/title-5-inspection/) · [Seller's guide](https://title5roster.com/sellers-guide/) · [Buyer's guide](https://title5roster.com/buyers-guide/) · [Inspection cost](https://title5roster.com/title-5-inspection-cost/)

@@ -341,10 +341,12 @@ It is for Massachusetts home buyers, sellers, agents and attorneys who need a Ti
 - [How We Verify Listings](https://title5roster.com/how-we-verify/)
 
 ## Guides
+- [Title 5 guides hub](https://title5roster.com/guides/): all Title 5 guides in one place
 - [Title 5 Septic Inspection at Sale: What Massachusetts Requires](https://title5roster.com/title-5-inspection/)
 - [Title 5 Inspection Cost in Massachusetts: Prices, Pumping, Repairs and Tax Credit](https://title5roster.com/title-5-inspection-cost/): most Title 5 inspections in Massachusetts cost about $300–$900, with $400–$600 common; pumping, if needed, is often $250–$500 extra; MassDEP doesn't regulate inspection fees, and some towns charge a report filing fee (Falmouth charges $40)
 - [Buying a Massachusetts Home with a Septic System: Title 5 Guide](https://title5roster.com/buyers-guide/)
 - [Selling a Massachusetts Home with a Septic System: Title 5 Guide](https://title5roster.com/sellers-guide/)
+- [Title 5 inspector data](https://title5roster.com/title-5-inspector-data/): 1,139 approved inspectors by county and expiry, CSV
 
 ## Get free quotes
 

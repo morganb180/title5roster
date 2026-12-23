@@ -14,6 +14,8 @@ canonical: https://title5roster.com/county/plymouth/
 
 Towns: [Abington](https://title5roster.com/town/abington-ma/) (1) · [Bridgewater](https://title5roster.com/town/bridgewater-ma/) (4) · [Brockton](https://title5roster.com/town/brockton-ma/) (1) · [Carver](https://title5roster.com/town/carver-ma/) (8) · [Duxbury](https://title5roster.com/town/duxbury-ma/) (5) · [East Bridgewater](https://title5roster.com/town/east-bridgewater-ma/) (3) · [Halifax](https://title5roster.com/town/halifax-ma/) (4) · [Hanover](https://title5roster.com/town/hanover-ma/) (8) · [Hanson](https://title5roster.com/town/hanson-ma/) (4) · [Hingham](https://title5roster.com/town/hingham-ma/) (6) · [Kingston](https://title5roster.com/town/kingston-ma/) (5) · [Lakeville](https://title5roster.com/town/lakeville-ma/) (8) · [Marshfield](https://title5roster.com/town/marshfield-ma/) (6) · [Mattapoisett](https://title5roster.com/town/mattapoisett-ma/) (2) · [Middleborough](https://title5roster.com/town/middleborough-ma/) (15) · [Norwell](https://title5roster.com/town/norwell-ma/) (8) · [Pembroke](https://title5roster.com/town/pembroke-ma/) (10) · [Plymouth](https://title5roster.com/town/plymouth-ma/) (23) · [Plympton](https://title5roster.com/town/plympton-ma/) (6) · [Rochester](https://title5roster.com/town/rochester-ma/) (4) · [Rockland](https://title5roster.com/town/rockland-ma/) (4) · [Scituate](https://title5roster.com/town/scituate-ma/) (8) · [Wareham](https://title5roster.com/town/wareham-ma/) (11) · [West Bridgewater](https://title5roster.com/town/west-bridgewater-ma/) (5) · [Whitman](https://title5roster.com/town/whitman-ma/) (1)
 
+**Title 5 homeowner guides:** [All Title 5 guides](https://title5roster.com/guides/) · [Title 5 inspection explained](https://title5roster.com/title-5-inspection/) · [Title 5 inspection cost](https://title5roster.com/title-5-inspection-cost/) · [Seller's guide](https://title5roster.com/sellers-guide/) · [Buyer's guide](https://title5roster.com/buyers-guide/)
+
 ## Abington
 
 ✔ MassDEP-approved System Inspector
@@ -2101,4 +2103,4 @@ We don't have county-specific price data. Published 2026 estimates put the inspe
 
 ## Title 5 guides
 
-[Title 5 explained](https://title5roster.com/title-5-inspection/) · [Seller's guide](https://title5roster.com/sellers-guide/) · [Buyer's guide](https://title5roster.com/buyers-guide/) · [Inspection cost](https://title5roster.com/title-5-inspection-cost/)
+[All Title 5 guides](https://title5roster.com/guides/) · [Title 5 explained](https://title5roster.com/title-5-inspection/) · [Seller's guide](https://title5roster.com/sellers-guide/) · [Buyer's guide](https://title5roster.com/buyers-guide/) · [Inspection cost](https://title5roster.com/title-5-inspection-cost/)

@@ -14,6 +14,8 @@ canonical: https://title5roster.com/county/barnstable/
 
 Towns: [Barnstable](https://title5roster.com/town/barnstable-ma/) (17) · [Bourne](https://title5roster.com/town/bourne-ma/) (13) · [Brewster](https://title5roster.com/town/brewster-ma/) (9) · [Chatham](https://title5roster.com/town/chatham-ma/) (2) · [Dennis](https://title5roster.com/town/dennis-ma/) (12) · [Eastham](https://title5roster.com/town/eastham-ma/) (3) · [Falmouth](https://title5roster.com/town/falmouth-ma/) (13) · [Harwich](https://title5roster.com/town/harwich-ma/) (10) · [Mashpee](https://title5roster.com/town/mashpee-ma/) (5) · [Orleans](https://title5roster.com/town/orleans-ma/) (5) · [Provincetown](https://title5roster.com/town/provincetown-ma/) (1) · [Sandwich](https://title5roster.com/town/sandwich-ma/) (15) · [Truro](https://title5roster.com/town/truro-ma/) (2) · [Wellfleet](https://title5roster.com/town/wellfleet-ma/) (3) · [Yarmouth](https://title5roster.com/town/yarmouth-ma/) (12)
 
+**Title 5 homeowner guides:** [All Title 5 guides](https://title5roster.com/guides/) · [Title 5 inspection explained](https://title5roster.com/title-5-inspection/) · [Title 5 inspection cost](https://title5roster.com/title-5-inspection-cost/) · [Seller's guide](https://title5roster.com/sellers-guide/) · [Buyer's guide](https://title5roster.com/buyers-guide/)
+
 ## Barnstable
 
 ✔ MassDEP-approved System Inspector
@@ -1607,4 +1609,4 @@ We don't have county-specific price data. Published 2026 estimates put the inspe
 
 ## Title 5 guides
 
-[Title 5 explained](https://title5roster.com/title-5-inspection/) · [Seller's guide](https://title5roster.com/sellers-guide/) · [Buyer's guide](https://title5roster.com/buyers-guide/) · [Inspection cost](https://title5roster.com/title-5-inspection-cost/)
+[All Title 5 guides](https://title5roster.com/guides/) · [Title 5 explained](https://title5roster.com/title-5-inspection/) · [Seller's guide](https://title5roster.com/sellers-guide/) · [Buyer's guide](https://title5roster.com/buyers-guide/) · [Inspection cost](https://title5roster.com/title-5-inspection-cost/)

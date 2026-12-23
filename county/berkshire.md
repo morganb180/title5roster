@@ -14,6 +14,8 @@ canonical: https://title5roster.com/county/berkshire/
 
 Towns: [Adams](https://title5roster.com/town/adams-ma/) (1) · [Becket](https://title5roster.com/town/becket-ma/) (1) · [Cheshire](https://title5roster.com/town/cheshire-ma/) (3) · [Clarksburg](https://title5roster.com/town/clarksburg-ma/) (1) · [Dalton](https://title5roster.com/town/dalton-ma/) (1) · [Egremont](https://title5roster.com/town/egremont-ma/) (1) · [Florida](https://title5roster.com/town/florida-ma/) (1) · [Great Barrington](https://title5roster.com/town/great-barrington-ma/) (6) · [Hancock](https://title5roster.com/town/hancock-ma/) (1) · [Hinsdale](https://title5roster.com/town/hinsdale-ma/) (2) · [Lanesborough](https://title5roster.com/town/lanesborough-ma/) (3) · [Lee](https://title5roster.com/town/lee-ma/) (2) · [Lenox](https://title5roster.com/town/lenox-ma/) (3) · [Monterey](https://title5roster.com/town/monterey-ma/) (1) · [New Marlborough](https://title5roster.com/town/new-marlborough-ma/) (2) · [North Adams](https://title5roster.com/town/north-adams-ma/) (3) · [Otis](https://title5roster.com/town/otis-ma/) (4) · [Pittsfield](https://title5roster.com/town/pittsfield-ma/) (7) · [Savoy](https://title5roster.com/town/savoy-ma/) (1) · [Sheffield](https://title5roster.com/town/sheffield-ma/) (6) · [Washington](https://title5roster.com/town/washington-ma/) (1) · [West Stockbridge](https://title5roster.com/town/west-stockbridge-ma/) (1) · [Williamstown](https://title5roster.com/town/williamstown-ma/) (2) · [Windsor](https://title5roster.com/town/windsor-ma/) (1)
 
+**Title 5 homeowner guides:** [All Title 5 guides](https://title5roster.com/guides/) · [Title 5 inspection explained](https://title5roster.com/title-5-inspection/) · [Title 5 inspection cost](https://title5roster.com/title-5-inspection-cost/) · [Seller's guide](https://title5roster.com/sellers-guide/) · [Buyer's guide](https://title5roster.com/buyers-guide/)
+
 ## Adams
 
 ✔ MassDEP-approved System Inspector
@@ -787,4 +789,4 @@ We don't have county-specific price data. Published 2026 estimates put the inspe
 
 ## Title 5 guides
 
-[Title 5 explained](https://title5roster.com/title-5-inspection/) · [Seller's guide](https://title5roster.com/sellers-guide/) · [Buyer's guide](https://title5roster.com/buyers-guide/) · [Inspection cost](https://title5roster.com/title-5-inspection-cost/)
+[All Title 5 guides](https://title5roster.com/guides/) · [Title 5 explained](https://title5roster.com/title-5-inspection/) · [Seller's guide](https://title5roster.com/sellers-guide/) · [Buyer's guide](https://title5roster.com/buyers-guide/) · [Inspection cost](https://title5roster.com/title-5-inspection-cost/)
