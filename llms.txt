@@ -13,9 +13,9 @@ It is for Massachusetts home buyers, sellers, agents and attorneys who need a Ti
 ## Guides
 - [Title 5 guides hub](https://title5roster.com/guides/): all Title 5 guides in one place
 - [Title 5 Septic Inspection at Sale: What Massachusetts Requires](https://title5roster.com/title-5-inspection/): what's required at transfer
-- [Buying a Massachusetts Home with a Septic System: Title 5 Guide](https://title5roster.com/buyers-guide/): buyer's guide with quick answer; get a copy of the Title 5 report (good for 2 years); conditional pass means component repairs, a fail means an upgrade within 2 years; negotiation and escrow options; Title 5 vs a general home inspection; 7 buyer FAQs
-- [Selling a Massachusetts Home with a Septic System: Title 5 Guide](https://title5roster.com/sellers-guide/): most sales need a MassDEP-approved inspection within 2 years before the sale (up to 6 months after if weather prevents it); report good for 2 years; a fail means an upgrade within 2 years even if you don't sell; 310 CMR 15.301 exemptions
-- [Title 5 Inspection Cost in Massachusetts: Prices, Pumping, Repairs and Tax Credit](https://title5roster.com/title-5-inspection-cost/): most Title 5 inspections in Massachusetts cost about $300–$900, with $400–$600 common; pumping, if needed, is often $250–$500 extra; MassDEP doesn't regulate inspection fees, and some towns charge a report filing fee (Falmouth charges $40)
+- [Buying a Massachusetts Home with a Septic System: Title 5 Guide](https://title5roster.com/buyers-guide/): buyer's guide to Title 5; get the report, check its date and result, what a pass, conditional pass and fail mean, options when a system doesn't pass, and what changes if you add a bedroom
+- [Selling a Massachusetts Home with a Septic System: Title 5 Guide](https://title5roster.com/sellers-guide/): seller's guide to Title 5; inspect before listing, steps to take, what a conditional pass or fail means for the sale, and which transfers are exempt under 310 CMR 15.301
+- [Title 5 Inspection Cost in Massachusetts: Prices, Pumping, Repairs and Tax Credit](https://title5roster.com/title-5-inspection-cost/): most Title 5 inspections cost $300–$900, commonly $400–$600; pumping $250–$500 is often extra; replacement after a failure about $15,000–$35,000; what changes the price, who pays, and state tax credit and loan help
 - [Title 5 inspector data](https://title5roster.com/title-5-inspector-data/): 1,139 approved inspectors by county and expiry, CSV
 
 ## Get free quotes
