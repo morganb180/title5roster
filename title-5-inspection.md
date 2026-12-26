@@ -4,79 +4,57 @@ description: "When a Title 5 septic inspection is required at a Massachusetts pr
 canonical: https://title5roster.com/title-5-inspection/
 ---
 
-# Title 5 septic inspections at property transfer, explained
+# Title 5 inspections in a home sale
 
-> Last updated 2026-10-13. Checked against the official sources listed at the end of this page.
+If you sell a Massachusetts home with a septic system or cesspool, you usually need a Title 5 inspection within **2 years before** the sale. A MassDEP-approved inspector has to do it.
 
-Reviewed by Title 5 Roster staff
+Updated Dec 25, 2026
 
-Title 5 of the Massachusetts State Environmental Code (310 CMR 15.000) governs septic systems. Most sales of a property with a septic system or cesspool need a **system inspection by a MassDEP-approved System Inspector**.
+If weather makes that impossible, it can wait up to 6 months after the sale, as long as the seller tells the buyer in writing. One inspection covers every sale in its 2-year window.
 
-## What does Title 5 require when a home is sold?
+## Results
 
-Most sales need a Title 5 inspection by a MassDEP-approved System Inspector within 2 years before the sale, or within 6 months after the sale if weather prevents the inspection beforehand, reported on the MassDEP form within 30 days.
+| Result | What it means |
+| --- | --- |
+| Pass | The system works on the day of the inspection. It isn't a guarantee it will keep working |
+| Conditional pass | A specific part needs fixing, such as a cracked tank, broken pipe or faulty pump chamber. It passes once repaired with Board of Health approval |
+| Fail | The system must be upgraded within 2 years, unless the Board of Health or MassDEP sets another schedule. That holds even if the sale falls through |
 
-* An inspection **within 2 years before** the sale. The 3-year window for a system pumped every year applies only to a foreclosure, a levy of execution or a bankruptcy sale.
-* If weather prevents inspection, it can happen **up to 6 months after** the transfer, if the seller notifies the buyer in writing.
-* The inspector must use the MassDEP form and submit the report within **30 days**, usually to the local Board of Health. The buyer gets a copy.
-* One inspection covers multiple sales within its 2-year window.
+Source: [310 CMR 15.300–15.305](https://www.mass.gov/regulations/310-CMR-1500-the-state-environmental-code-title-5).
 
-## Which property transfers are exempt from a Title 5 inspection?
+The inspector files the report within 30 days, usually with the local Board of Health. The buyer gets a copy.
 
-Common exemptions include transfers between spouses, parents and children or full siblings (and certain trusts), refinancing, a recorded Board of Health upgrade or sewer agreement, and systems with a recent Certificate of Compliance.
+## Transfers that don't need one
 
-* Transfers between spouses, parents and children, or full siblings, and certain trusts.
-* Refinancing, taking a mortgage, or changes where no new parties are introduced.
-* A signed, recorded agreement with the Board of Health to upgrade or connect to sewer within 2 years.
-* A new or upgraded system with a Certificate of Compliance in the past 2 years (up to 3 with pumping).
+- Between spouses, parents and children, or full siblings, and into certain trusts
+- Refinancing, or changes that don't add a new party
+- When you have a signed, recorded agreement to upgrade or connect to sewer within 2 years
+- When a new or upgraded system got its Certificate of Compliance in the past 2 years, or up to 3 with pumping
 
-## What do pass, conditional pass and fail mean in a Title 5 inspection?
+Source: [Mass.gov](https://www.mass.gov/guides/buying-or-selling-property-with-a-septic-system). Your Board of Health can be stricter.
 
-A pass means the system protects health and the environment on the inspection date; a conditional pass means specific components need repair; a fail means the system must be upgraded within 2 years.
+You may read that yearly pumping stretches an inspection to 3 years. That only applies to foreclosures, levies and bankruptcy sales.
 
-* **Pass:** the system can protect public health and the environment as of the inspection date. That is not a guarantee it will keep working.
-* **Conditional pass:** specific components need repair or replacement, such as a metal or cracked tank, a broken pipe, an uneven distribution box, or a faulty pump chamber. Once repaired with Board of Health approval, the system passes. Soil absorption systems and cesspools cannot get a conditional pass.
-* **Fail:** the system must be upgraded within 2 years unless the Board of Health or MassDEP sets another schedule. The obligation remains even if the owner cancels the sale.
+## Condos and shared systems
 
-## How does Title 5 apply to condos, shared and large systems?
+Shared systems and condos with 5 or more units are inspected every 3 years. Smaller condos can do the same, or inspect a unit's system within 2 years before it sells.
 
-Condominiums with 5 or more units and shared systems are inspected every 3 years; smaller condos inspect every 3 years or within 2 years before a unit's sale.
+**Need a Title 5 inspection?** We connect you with up to 3 nearby MassDEP-approved inspectors. They contact you directly. [Get free quotes](https://title5roster.com/quotes/)
 
-Condominiums with 5 or more units inspect all systems every 3 years. Smaller condos either inspect every 3 years or inspect the unit's system within 2 years before its sale. Shared systems are inspected every 3 years.
+## Common questions
 
-## How do I report a problem with a Title 5 inspection?
+### Who pays?
 
-Contact your regional MassDEP office's Title 5 staff. Report suspected falsified reports to the Massachusetts Environmental Strike Force.
+The seller arranges it unless you both agree otherwise in writing before the transfer.
 
-Contact your regional MassDEP office's Title 5 staff. Suspected falsified reports: Massachusetts Environmental Strike Force, 617-556-1000 or 1-888-VIOLATE.
+### Can a town health agent do it?
 
-## Frequently asked questions
+Only if they're a MassDEP-approved inspector, and they can't represent both the Board of Health and the owner.
 
-**How long is a Title 5 inspection good for?**
+## Related guides
 
-Generally 2 years for a sale. The 3-year window for a system pumped every year applies only to a foreclosure, a levy of execution or a bankruptcy sale.
+- [Title 5 inspection cost](https://title5roster.com/title-5-inspection-cost/)
+- [Guide for sellers](https://title5roster.com/sellers-guide/)
+- [Guide for buyers](https://title5roster.com/buyers-guide/)
 
-**Who pays for the Title 5 inspection?**
-
-The property owner (seller) is responsible for arranging it. Buyer and seller can shift that responsibility in writing before the transfer, as long as the inspection still happens on time.
-
-**Can a town health agent do my inspection?**
-
-Only a MassDEP-approved System Inspector can do it, and an inspector may not act as an agent of the Board of Health while also representing the owner.
-
-**What if it's winter and the ground is frozen?**
-
-If weather prevents the inspection before the sale, it can be done up to 6 months after, provided the seller tells the buyer in writing.
-
-Sources: [Mass.gov: Buying or Selling Property with a Septic System](https://www.mass.gov/guides/buying-or-selling-property-with-a-septic-system) and [310 CMR 15.000 (Title 5)](https://www.mass.gov/regulations/310-CMR-1500-the-state-environmental-code-title-5), sections 15.300-15.305. Retrieved 2026-10-12. General information, not legal advice; local Boards of Health can have stricter rules.
-
-[Find an approved inspector](https://title5roster.com/towns/)
-
-## Sources
-
-- [Mass.gov: Buying or Selling Property with a Septic System](https://www.mass.gov/guides/buying-or-selling-property-with-a-septic-system)
-- [310 CMR 15.000 (Title 5)](https://www.mass.gov/regulations/310-CMR-1500-the-state-environmental-code-title-5)
-
-## How do I find a MassDEP-approved Title 5 inspector?
-
-[Browse all towns](https://title5roster.com/towns/) · [Browse by county](https://title5roster.com/counties/) · [Plymouth](https://title5roster.com/town/plymouth-ma/) · [Barnstable](https://title5roster.com/town/barnstable-ma/) · [Middleborough](https://title5roster.com/town/middleborough-ma/) · [Sandwich](https://title5roster.com/town/sandwich-ma/) · [Bourne](https://title5roster.com/town/bourne-ma/) · [Falmouth](https://title5roster.com/town/falmouth-ma/)
+Sources are linked where they are used. General information, not legal advice.

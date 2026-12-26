@@ -12,11 +12,11 @@ It is for Massachusetts home buyers, sellers, agents and attorneys who need a Ti
 
 ## Guides
 - [Title 5 guides hub](https://title5roster.com/guides/): all Title 5 guides in one place
-- [Title 5 Septic Inspection at Sale: What Massachusetts Requires](https://title5roster.com/title-5-inspection/): what's required at transfer
+- [Title 5 Septic Inspection at Sale: What Massachusetts Requires](https://title5roster.com/title-5-inspection/): when a Title 5 inspection is required in a sale, the 2-year window, winter exception, exempt transfers, and what pass, conditional pass and fail mean
 - [Buying a Massachusetts Home with a Septic System: Title 5 Guide](https://title5roster.com/buyers-guide/): buyer's guide to Title 5; get the report, check its date and result, what a pass, conditional pass and fail mean, options when a system doesn't pass, and what changes if you add a bedroom
 - [Selling a Massachusetts Home with a Septic System: Title 5 Guide](https://title5roster.com/sellers-guide/): seller's guide to Title 5; inspect before listing, steps to take, what a conditional pass or fail means for the sale, and which transfers are exempt under 310 CMR 15.301
 - [Title 5 Inspection Cost in Massachusetts: Prices, Pumping, Repairs and Tax Credit](https://title5roster.com/title-5-inspection-cost/): most Title 5 inspections cost $300–$900, commonly $400–$600; pumping $250–$500 is often extra; replacement after a failure about $15,000–$35,000; what changes the price, who pays, and state tax credit and loan help
-- [Title 5 inspector data](https://title5roster.com/title-5-inspector-data/): 1,139 approved inspectors by county and expiry, CSV
+- [Title 5 inspector data](https://title5roster.com/title-5-inspector-data/): 1,139 approved inspectors by county and approval expiry, with a CSV
 
 ## About
 - [About Title 5 Roster](https://title5roster.com/about/)
@@ -342,11 +342,11 @@ It is for Massachusetts home buyers, sellers, agents and attorneys who need a Ti
 
 ## Guides
 - [Title 5 guides hub](https://title5roster.com/guides/): all Title 5 guides in one place
-- [Title 5 Septic Inspection at Sale: What Massachusetts Requires](https://title5roster.com/title-5-inspection/)
+- [Title 5 Septic Inspection at Sale: What Massachusetts Requires](https://title5roster.com/title-5-inspection/): when a Title 5 inspection is required in a sale, the 2-year window, winter exception, exempt transfers, and what pass, conditional pass and fail mean
 - [Title 5 Inspection Cost in Massachusetts: Prices, Pumping, Repairs and Tax Credit](https://title5roster.com/title-5-inspection-cost/): most Title 5 inspections cost $300–$900, commonly $400–$600; pumping $250–$500 is often extra; replacement after a failure about $15,000–$35,000; what changes the price, who pays, and state tax credit and loan help
 - [Buying a Massachusetts Home with a Septic System: Title 5 Guide](https://title5roster.com/buyers-guide/): buyer's guide to Title 5; get the report, check its date and result, what a pass, conditional pass and fail mean, options when a system doesn't pass, and what changes if you add a bedroom
 - [Selling a Massachusetts Home with a Septic System: Title 5 Guide](https://title5roster.com/sellers-guide/): seller's guide to Title 5; inspect before listing, steps to take, what a conditional pass or fail means for the sale, and which transfers are exempt under 310 CMR 15.301
-- [Title 5 inspector data](https://title5roster.com/title-5-inspector-data/): 1,139 approved inspectors by county and expiry, CSV
+- [Title 5 inspector data](https://title5roster.com/title-5-inspector-data/): 1,139 approved inspectors by county and approval expiry, with a CSV
 
 ## Get free quotes
 
