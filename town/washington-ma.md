@@ -1,862 +1,524 @@
 ---
-title: "Title 5 Septic Inspectors in Washington, MA"
-description: "1 MassDEP-approved Title 5 septic inspector lists a Washington address, plus 54 more listings in Berkshire County. Approval IDs and expiry dates from NEIWPCC."
+title: "Title 5 Inspection in Washington, MA: Approved Septic Inspectors"
+description: "Title 5 inspection rules for selling a home in Washington, MA, typical costs, and 1 MassDEP-approved septic inspector with an address in Washington."
 canonical: https://title5roster.com/town/washington-ma/
 ---
 
-[Home](https://title5roster.com/) › [Towns](https://title5roster.com/towns/) › Washington
+[Home](https://title5roster.com/) / [Towns](https://title5roster.com/towns/) / Washington
 
-# Title 5 septic inspectors in Washington, MA
+# Title 5 septic inspection in Washington, MA
 
-**Quick answer:** Selling a home with a septic system in Washington? Title 5 generally requires an inspection by a MassDEP-approved System Inspector within 2 years before the sale, or within 6 months after the sale if weather prevents the inspection beforehand, and the report goes to the Washington Board of Health. The 3-year window for a system pumped every year applies only to a foreclosure, a levy of execution or a bankruptcy sale. Title 5 Roster lists 1 approved inspector with a Washington address and 54 more listings elsewhere in Berkshire County. Published 2026 estimates put the inspection alone at $300–$900; pumping is often extra.
+If you're selling a home with a septic system in Washington, Massachusetts generally requires a Title 5 inspection within 2 years before the sale.
 
-**1 MassDEP-approved System Inspector** lists a Washington address on NEIWPCC's 10/2/2026 list. Inspectors often work across a region, so the Berkshire County inspectors below may also cover Washington. Ask each one about availability and price.
+Updated Dec 31, 2026
 
-Selling a home with a septic system in Washington? Title 5 generally requires an inspection within 2 years before the sale, or within 6 months after the sale if weather prevents the inspection beforehand, and the report goes to the Washington Board of Health ([Mass.gov](https://www.mass.gov/guides/buying-or-selling-property-with-a-septic-system)). The 3-year window for a system pumped every year applies only to a foreclosure, a levy of execution or a bankruptcy sale. Local bylaws can add rules, so check with the Washington Board of Health.
+## When you need an inspection
 
-**Title 5 homeowner guides:** [All Title 5 guides](https://title5roster.com/guides/) · [Title 5 inspection explained](https://title5roster.com/title-5-inspection/) · [Title 5 inspection cost](https://title5roster.com/title-5-inspection-cost/) · [Seller's guide](https://title5roster.com/sellers-guide/) · [Buyer's guide](https://title5roster.com/buyers-guide/)
+A MassDEP-approved inspector must perform the inspection. If weather prevents it before the sale, you have up to 6 months afterward, provided the seller tells the buyer in writing. The inspector sends the report to the Washington Board of Health ([Mass.gov](https://www.mass.gov/guides/buying-or-selling-property-with-a-septic-system)).
 
-## Which Title 5 inspectors are based in Washington, MA? (1)
+Local bylaws can add requirements, so check with the Washington Board of Health.
 
-1 MassDEP-approved System Inspector lists a Washington address on NEIWPCC's 10/2/2026 list.
+## What an inspection costs
 
-✔ MassDEP-approved System Inspector
+Published 2026 estimates put the inspection itself at $300–$900; pumping is often extra. MassDEP doesn't regulate fees. [See the sources and what affects the price](https://title5roster.com/title-5-inspection-cost/).
+
+## Inspectors in Washington (1)
 
 ### Paul M. Willis
 
 Washington, MA
 
-1 approved inspector
+[Paul M. Willis](https://title5roster.com/inspectors/paul-m-willis-si14084/) (SI #14084, approval expires 2029-06-30)
 
-* [Paul M. Willis](https://title5roster.com/inspectors/paul-m-willis-si14084/) (SI #14084, approval expires 2029-06-30)
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14084)
 
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14084)
+## Other inspectors in Berkshire County
 
-## Which other Berkshire County Title 5 inspectors may cover Washington? (54)
+Inspectors often work across a region. Before hiring, ask whether the inspector covers your property in Washington.
 
-54 more listings are elsewhere in Berkshire County. Inspectors often work across a region, so ask each one about availability and price.
-
-✔ MassDEP-approved System Inspector
+**Show 54 other listings in Berkshire County**
 
 ### A-1 Inc.
 
-Based in Clarksburg
-
 Clarksburg, MA
 
-1 approved inspector
+[John M. Cellana](https://title5roster.com/inspectors/john-m-cellana-si13249/) (SI #13249, approval expires 2028-06-30)
 
-* [John M. Cellana](https://title5roster.com/inspectors/john-m-cellana-si13249/) (SI #13249, approval expires 2028-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T13249)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T13249)
 
 ### A-1 Septic & Sewer
 
-Based in North Adams
-
 North Adams, MA
 
-1 approved inspector
+[David Cellana](https://title5roster.com/inspectors/david-cellana-si12701/) (SI #12701, approval expires 2028-06-30)
 
-* [David Cellana](https://title5roster.com/inspectors/david-cellana-si12701/) (SI #12701, approval expires 2028-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T12701)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T12701)
 
 ### Bergeron Contracting
 
-Based in Savoy
-
 Savoy, MA
 
-1 approved inspector
+[Gerard Bergeron](https://title5roster.com/inspectors/gerard-bergeron-si2817/) (SI #2817, approval expires 2028-06-30)
 
-* [Gerard Bergeron](https://title5roster.com/inspectors/gerard-bergeron-si2817/) (SI #2817, approval expires 2028-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T2817)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T2817)
 
 ### Berkshire Engineering
 
-Based in Lee
-
 Lee, MA
 
-1 approved inspector
+**3.5** (8) [Google Maps](https://maps.google.com/?cid=14081460036918082877&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-* [Nicholas Bruzzi](https://title5roster.com/inspectors/nicholas-bruzzi-si15202/) (SI #15202, approval expires 2029-07-01)
+[Nicholas Bruzzi](https://title5roster.com/inspectors/nicholas-bruzzi-si15202/) (SI #15202, approval expires 2029-07-01)
 
-Google rating 3.5 (8 reviews)  
-Google rating from the firm's [Google Maps listing](https://maps.google.com/?cid=14081460036918082877&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA), retrieved 2026-10-30.
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T15202)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T15202)
 
 ### Berkshire Pittsfield Septic
 
-Based in Lanesborough
-
 Lanesborough, MA (listed as Lanesboro)
 
-1 approved inspector
+**4.5** (32) [Google Maps](https://maps.google.com/?cid=8785996511814751202&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-* [Jennifer Sweet](https://title5roster.com/inspectors/jennifer-sweet-si14920/) (SI #14920, approval expires 2027-07-01)
+[Jennifer Sweet](https://title5roster.com/inspectors/jennifer-sweet-si14920/) (SI #14920, approval expires 2027-07-01)
 
-Google rating 4.5 (32 reviews)  
-Google rating from the firm's [Google Maps listing](https://maps.google.com/?cid=8785996511814751202&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA), retrieved 2026-10-30.
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14920)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14920)
 
 ### Berkshire Regional Planning Commission
 
-Based in Pittsfield
-
 Pittsfield, MA
 
-1 approved inspector
+[Daniel Hassett](https://title5roster.com/inspectors/daniel-hassett-si14999/) (SI #14999, approval expires 2028-02-01)
 
-* [Daniel Hassett](https://title5roster.com/inspectors/daniel-hassett-si14999/) (SI #14999, approval expires 2028-02-01)
-
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14999)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14999)
 
 ### Berkshire Septic
 
-Based in Adams
-
 Adams, MA
 
-1 approved inspector
+[Francis Schonfelder](https://title5roster.com/inspectors/francis-schonfelder-si621/) (SI #621, approval expires 2028-06-30)
 
-* [Francis Schonfelder](https://title5roster.com/inspectors/francis-schonfelder-si621/) (SI #621, approval expires 2028-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T621)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T621)
 
 ### DAF Environmental, LLC
 
-Based in Hinsdale
-
 Hinsdale, MA
 
-1 approved inspector
+[Edward Fahey](https://title5roster.com/inspectors/edward-fahey-si4362/) (SI #4362, approval expires 2028-06-30)
 
-* [Edward Fahey](https://title5roster.com/inspectors/edward-fahey-si4362/) (SI #4362, approval expires 2028-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T4362)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T4362)
 
 ### Foresight Land Services
 
-Based in Pittsfield
-
 Pittsfield, MA
 
-1 approved inspector
+**3.0** (2) [Google Maps](https://maps.google.com/?cid=18189051906145490669&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-* [Bryan Siter](https://title5roster.com/inspectors/bryan-siter-si14914/) (SI #14914, approval expires 2026-11-01)
+[Bryan Siter](https://title5roster.com/inspectors/bryan-siter-si14914/) (SI #14914, approval expires 2026-11-01)
 
-Google rating 3.0 (2 reviews)  
-Google rating from the firm's [Google Maps listing](https://maps.google.com/?cid=18189051906145490669&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA), retrieved 2026-10-30.
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14914)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14914)
 
 ### Guntlow Associates
 
-Based in Williamstown
-
 Williamstown, MA
 
-1 approved inspector
+**5.0** (2) [Google Maps](https://maps.google.com/?cid=4803303511113862886&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-* [Robert J. Kaska](https://title5roster.com/inspectors/robert-j-kaska-si13931/) (SI #13931, approval expires 2027-06-30)
+[Robert J. Kaska](https://title5roster.com/inspectors/robert-j-kaska-si13931/) (SI #13931, approval expires 2027-06-30)
 
-Google rating 5.0 (2 reviews)  
-Google rating from the firm's [Google Maps listing](https://maps.google.com/?cid=4803303511113862886&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA), retrieved 2026-10-30.
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T13931)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T13931)
 
 ### Guntlow and Associates
 
-Based in Williamstown
-
 Williamstown, MA
 
-2 approved inspectors
+**5.0** (2) [Google Maps](https://maps.google.com/?cid=4803303511113862886&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-* [Charles J. LaBatt](https://title5roster.com/inspectors/charles-j-labatt-si3757/) (SI #3757, approval expires 2028-06-30)
-* [Vincent P. Guntlow](https://title5roster.com/inspectors/vincent-p-guntlow-si994/) (SI #994, approval expires 2028-06-30)
+**2 approved inspectors**
 
-Google rating 5.0 (2 reviews)  
-Google rating from the firm's [Google Maps listing](https://maps.google.com/?cid=4803303511113862886&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA), retrieved 2026-10-30.
+- [Charles J. LaBatt](https://title5roster.com/inspectors/charles-j-labatt-si3757/) (SI #3757, approval expires 2028-06-30)
+- [Vincent P. Guntlow](https://title5roster.com/inspectors/vincent-p-guntlow-si994/) (SI #994, approval expires 2028-06-30)
 
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T994)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T994)
 
 ### JR Wilkinson Construction
 
-Based in Sheffield
-
 Sheffield, MA
 
-1 approved inspector
+**3.8** (6) [Google Maps](https://maps.google.com/?cid=4610343845787979006&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-* [Joseph Wilkinson III](https://title5roster.com/inspectors/joseph-wilkinson-iii-si13445/) (SI #13445, approval expires 2029-06-30)
+[Joseph Wilkinson III](https://title5roster.com/inspectors/joseph-wilkinson-iii-si13445/) (SI #13445, approval expires 2029-06-30)
 
-Google rating 3.8 (6 reviews)  
-Google rating from the firm's [Google Maps listing](https://maps.google.com/?cid=4610343845787979006&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA), retrieved 2026-10-30.
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T13445)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T13445)
 
 ### Kahlstrom Enterprises Inc.
 
-Based in Otis
-
 Otis, MA
 
-1 approved inspector
+[Edgar Kahlstrom](https://title5roster.com/inspectors/edgar-kahlstrom-si14859/) (SI #14859, approval expires 2029-06-30)
 
-* [Edgar Kahlstrom](https://title5roster.com/inspectors/edgar-kahlstrom-si14859/) (SI #14859, approval expires 2029-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14859)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14859)
 
 ### Kelly Granger Parsons Associates
 
-Based in Great Barrington
-
 Great Barrington, MA
 
-1 approved inspector
+**2.6** (10) [Google Maps](https://maps.google.com/?cid=3371617826534298447&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-* [Hunter Tranter](https://title5roster.com/inspectors/hunter-tranter-si14945/) (SI #14945, approval expires 2027-08-01)
+[Hunter Tranter](https://title5roster.com/inspectors/hunter-tranter-si14945/) (SI #14945, approval expires 2027-08-01)
 
-Google rating 2.6 (10 reviews)  
-Google rating from the firm's [Google Maps listing](https://maps.google.com/?cid=3371617826534298447&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA), retrieved 2026-10-30.
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14945)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14945)
 
 ### Kelly, Granger & Parsons
 
-Based in Great Barrington
-
 Great Barrington, MA
 
-1 approved inspector
+**2.6** (10) [Google Maps](https://maps.google.com/?cid=3371617826534298447&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA)
 
-* [Charles M. Parsons](https://title5roster.com/inspectors/charles-m-parsons-si584/) (SI #584, approval expires 2028-06-30)
+[Charles M. Parsons](https://title5roster.com/inspectors/charles-m-parsons-si584/) (SI #584, approval expires 2028-06-30)
 
-Google rating 2.6 (10 reviews)  
-Google rating from the firm's [Google Maps listing](https://maps.google.com/?cid=3371617826534298447&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA), retrieved 2026-10-30.
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T584)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T584)
 
 ### Peck Construction
 
-Based in Great Barrington
-
 Great Barrington, MA (listed as Gt. Barrington)
 
-1 approved inspector
+[Donald M. Peck](https://title5roster.com/inspectors/donald-m-peck-si3299/) (SI #3299, approval expires 2028-06-30)
 
-* [Donald M. Peck](https://title5roster.com/inspectors/donald-m-peck-si3299/) (SI #3299, approval expires 2028-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T3299)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T3299)
 
 ### RAD Excavating
 
-Based in Otis
-
 Otis, MA (listed as East Otis)
 
-1 approved inspector
+[Christina Radwilowicz](https://title5roster.com/inspectors/christina-radwilowicz-si14942/) (SI #14942, approval expires 2027-08-01)
 
-* [Christina Radwilowicz](https://title5roster.com/inspectors/christina-radwilowicz-si14942/) (SI #14942, approval expires 2027-08-01)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14942)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14942)
 
 ### Trinity Engineering & Technical Svcs
 
-Based in North Adams
-
 North Adams, MA
 
-1 approved inspector
+[John E. Dupras](https://title5roster.com/inspectors/john-e-dupras-si4017/) (SI #4017, approval expires 2028-06-30)
 
-* [John E. Dupras](https://title5roster.com/inspectors/john-e-dupras-si4017/) (SI #4017, approval expires 2028-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T4017)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T4017)
 
 ### VanZandt Plumbing & Heating
 
-Based in Lenox
-
 Lenox, MA (listed as Lenoxdale)
 
-1 approved inspector
+[Jimmy VanZandt](https://title5roster.com/inspectors/jimmy-vanzandt-si14518/) (SI #14518, approval expires 2027-06-30)
 
-* [Jimmy VanZandt](https://title5roster.com/inspectors/jimmy-vanzandt-si14518/) (SI #14518, approval expires 2027-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14518)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14518)
 
 ### Yankee Septic
 
-Based in Lenox
-
 Lenox, MA (listed as Lenoxdale)
 
-1 approved inspector
+[Benjamin Collins](https://title5roster.com/inspectors/benjamin-collins-si14331/) (SI #14331, approval expires 2028-06-30)
 
-* [Benjamin Collins](https://title5roster.com/inspectors/benjamin-collins-si14331/) (SI #14331, approval expires 2028-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14331)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14331)
 
 ### Adam Mazzantini
 
-Based in Cheshire
-
 Cheshire, MA
 
-1 approved inspector
+[Adam Mazzantini](https://title5roster.com/inspectors/adam-mazzantini-si14346/) (SI #14346, approval expires 2028-06-30)
 
-* [Adam Mazzantini](https://title5roster.com/inspectors/adam-mazzantini-si14346/) (SI #14346, approval expires 2028-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14346)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14346)
 
 ### Alexander R. Thorp
 
-Based in Great Barrington
-
 Great Barrington, MA
 
-1 approved inspector
+[Alexander R. Thorp](https://title5roster.com/inspectors/alexander-r-thorp-si3995/) (SI #3995, approval expires 2028-06-30)
 
-* [Alexander R. Thorp](https://title5roster.com/inspectors/alexander-r-thorp-si3995/) (SI #3995, approval expires 2028-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T3995)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T3995)
 
 ### Allan E. Joyner
 
-Based in Lenox
-
 Lenox, MA
 
-1 approved inspector
+[Allan E. Joyner](https://title5roster.com/inspectors/allan-e-joyner-si3443/) (SI #3443, approval expires 2028-06-30)
 
-* [Allan E. Joyner](https://title5roster.com/inspectors/allan-e-joyner-si3443/) (SI #3443, approval expires 2028-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T3443)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T3443)
 
 ### Brent M. White
 
-Based in Pittsfield
-
 Pittsfield, MA
 
-1 approved inspector
+[Brent M. White](https://title5roster.com/inspectors/brent-m-white-si12291/) (SI #12291, approval expires 2027-06-30)
 
-* [Brent M. White](https://title5roster.com/inspectors/brent-m-white-si12291/) (SI #12291, approval expires 2027-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T12291)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T12291)
 
 ### Cameron Turner
 
-Based in Hancock
-
 Hancock, MA
 
-1 approved inspector
+[Cameron Turner](https://title5roster.com/inspectors/cameron-turner-si15054/) (SI #15054, approval expires 2028-08-01)
 
-* [Cameron Turner](https://title5roster.com/inspectors/cameron-turner-si15054/) (SI #15054, approval expires 2028-08-01)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T15054)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T15054)
 
 ### Christopher Tryon
 
-Based in Monterey
-
 Monterey, MA
 
-1 approved inspector
+[Christopher Tryon](https://title5roster.com/inspectors/christopher-tryon-si13272/) (SI #13272, approval expires 2029-06-30)
 
-* [Christopher Tryon](https://title5roster.com/inspectors/christopher-tryon-si13272/) (SI #13272, approval expires 2029-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T13272)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T13272)
 
 ### Crystal Wilkinson
 
-Based in Sheffield
-
 Sheffield, MA
 
-1 approved inspector
+[Crystal Wilkinson](https://title5roster.com/inspectors/crystal-wilkinson-si14333/) (SI #14333, approval expires 2028-06-30)
 
-* [Crystal Wilkinson](https://title5roster.com/inspectors/crystal-wilkinson-si14333/) (SI #14333, approval expires 2028-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14333)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14333)
 
 ### Daniel Gaylord
 
-Based in Lanesborough
-
 Lanesborough, MA (listed as Lanesboro)
 
-1 approved inspector
+[Daniel Gaylord](https://title5roster.com/inspectors/daniel-gaylord-si14379/) (SI #14379, approval expires 2028-06-30)
 
-* [Daniel Gaylord](https://title5roster.com/inspectors/daniel-gaylord-si14379/) (SI #14379, approval expires 2028-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14379)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14379)
 
 ### Daniel Karpinski
 
-Based in Pittsfield
-
 Pittsfield, MA
 
-1 approved inspector
+[Daniel Karpinski](https://title5roster.com/inspectors/daniel-karpinski-si14848/) (SI #14848, approval expires 2029-06-30)
 
-* [Daniel Karpinski](https://title5roster.com/inspectors/daniel-karpinski-si14848/) (SI #14848, approval expires 2029-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14848)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14848)
 
 ### Dante Cellana
 
-Based in North Adams
-
 North Adams, MA (listed as North Adam)
 
-1 approved inspector
+[Dante Cellana](https://title5roster.com/inspectors/dante-cellana-si14329/) (SI #14329, approval expires 2028-06-30)
 
-* [Dante Cellana](https://title5roster.com/inspectors/dante-cellana-si14329/) (SI #14329, approval expires 2028-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14329)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14329)
 
 ### Earl Moffatt
 
-Based in West Stockbridge
-
 West Stockbridge, MA
 
-1 approved inspector
+[Earl Moffatt](https://title5roster.com/inspectors/earl-moffatt-si14434/) (SI #14434, approval expires 2028-06-30)
 
-* [Earl Moffatt](https://title5roster.com/inspectors/earl-moffatt-si14434/) (SI #14434, approval expires 2028-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14434)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14434)
 
 ### Fred J. Sears
 
-Based in Dalton
-
 Dalton, MA
 
-1 approved inspector
+[Fred J. Sears](https://title5roster.com/inspectors/fred-j-sears-si4628/) (SI #4628, approval expires 2028-06-30)
 
-* [Fred J. Sears](https://title5roster.com/inspectors/fred-j-sears-si4628/) (SI #4628, approval expires 2028-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T4628)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T4628)
 
 ### Jason Dragonetti
 
-Based in Pittsfield
-
 Pittsfield, MA
 
-1 approved inspector
+[Jason Dragonetti](https://title5roster.com/inspectors/jason-dragonetti-si14465/) (SI #14465, approval expires 2029-06-30)
 
-* [Jason Dragonetti](https://title5roster.com/inspectors/jason-dragonetti-si14465/) (SI #14465, approval expires 2029-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14465)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14465)
 
 ### Jayne Smith
 
-Based in Sheffield
-
 Sheffield, MA
 
-1 approved inspector
+[Jayne Smith](https://title5roster.com/inspectors/jayne-smith-si13844/) (SI #13844, approval expires 2027-06-30)
 
-* [Jayne Smith](https://title5roster.com/inspectors/jayne-smith-si13844/) (SI #13844, approval expires 2027-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T13844)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T13844)
 
 ### Jeffrey Collingwood
 
-Based in Sheffield
-
 Sheffield, MA (listed as Ashley Falls)
 
-1 approved inspector
+[Jeffrey Collingwood](https://title5roster.com/inspectors/jeffrey-collingwood-si4029/) (SI #4029, approval expires 2028-06-30)
 
-* [Jeffrey Collingwood](https://title5roster.com/inspectors/jeffrey-collingwood-si4029/) (SI #4029, approval expires 2028-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T4029)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T4029)
 
 ### Jeffrey L. Gamelli, Jr.
 
-Based in Otis
-
 Otis, MA
 
-1 approved inspector
+[Jeffrey L. Gamelli, Jr.](https://title5roster.com/inspectors/jeffrey-l-gamelli-jr-si14089/) (SI #14089, approval expires 2029-06-30)
 
-* [Jeffrey L. Gamelli, Jr.](https://title5roster.com/inspectors/jeffrey-l-gamelli-jr-si14089/) (SI #14089, approval expires 2029-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14089)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14089)
 
 ### Jesse Giardina
 
-Based in Pittsfield
-
 Pittsfield, MA
 
-1 approved inspector
+[Jesse Giardina](https://title5roster.com/inspectors/jesse-giardina-si14066/) (SI #14066, approval expires 2028-06-30)
 
-* [Jesse Giardina](https://title5roster.com/inspectors/jesse-giardina-si14066/) (SI #14066, approval expires 2028-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14066)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14066)
 
 ### Joanne Vargas
 
-Based in Great Barrington
-
 Great Barrington, MA
 
-1 approved inspector
+[Joanne Vargas](https://title5roster.com/inspectors/joanne-vargas-si14577/) (SI #14577, approval expires 2027-06-30)
 
-* [Joanne Vargas](https://title5roster.com/inspectors/joanne-vargas-si14577/) (SI #14577, approval expires 2027-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14577)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14577)
 
 ### John D. Duquette Jr
 
-Based in Florida
-
 Florida, MA
 
-1 approved inspector
+[John D. Duquette Jr](https://title5roster.com/inspectors/john-d-duquette-jr-si13224/) (SI #13224, approval expires 2027-06-30)
 
-* [John D. Duquette Jr](https://title5roster.com/inspectors/john-d-duquette-jr-si13224/) (SI #13224, approval expires 2027-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T13224)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T13224)
 
 ### John Wagner
 
-Based in Otis
-
 Otis, MA (listed as East Otis)
 
-1 approved inspector
+[John Wagner](https://title5roster.com/inspectors/john-wagner-si13655/) (SI #13655, approval expires 2028-06-30)
 
-* [John Wagner](https://title5roster.com/inspectors/john-wagner-si13655/) (SI #13655, approval expires 2028-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T13655)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T13655)
 
 ### Joseph Trybus
 
-Based in Lanesborough
-
 Lanesborough, MA
 
-1 approved inspector
+[Joseph Trybus](https://title5roster.com/inspectors/joseph-trybus-si14475/) (SI #14475, approval expires 2028-06-30)
 
-* [Joseph Trybus](https://title5roster.com/inspectors/joseph-trybus-si14475/) (SI #14475, approval expires 2028-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14475)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14475)
 
 ### Kim Martin
 
-Based in Cheshire
-
 Cheshire, MA
 
-1 approved inspector
+[Kim Martin](https://title5roster.com/inspectors/kim-martin-si13926/) (SI #13926, approval expires 2027-06-30)
 
-* [Kim Martin](https://title5roster.com/inspectors/kim-martin-si13926/) (SI #13926, approval expires 2027-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T13926)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T13926)
 
 ### Korey Leonard
 
-Based in New Marlborough
-
 New Marlborough, MA
 
-1 approved inspector
+[Korey Leonard](https://title5roster.com/inspectors/korey-leonard-si13756/) (SI #13756, approval expires 2029-06-30)
 
-* [Korey Leonard](https://title5roster.com/inspectors/korey-leonard-si13756/) (SI #13756, approval expires 2029-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T13756)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T13756)
 
 ### Marc Del Grande
 
-Based in Hinsdale
-
 Hinsdale, MA
 
-1 approved inspector
+[Marc Del Grande](https://title5roster.com/inspectors/marc-del-grande-si14398/) (SI #14398, approval expires 2028-06-30)
 
-* [Marc Del Grande](https://title5roster.com/inspectors/marc-del-grande-si14398/) (SI #14398, approval expires 2028-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14398)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14398)
 
 ### Mark S. Carson
 
-Based in New Marlborough
-
 New Marlborough, MA
 
-1 approved inspector
+[Mark S. Carson](https://title5roster.com/inspectors/mark-s-carson-si2557/) (SI #2557, approval expires 2028-06-30)
 
-* [Mark S. Carson](https://title5roster.com/inspectors/mark-s-carson-si2557/) (SI #2557, approval expires 2028-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T2557)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T2557)
 
 ### Matthew L. Zieminski
 
-Based in Cheshire
-
 Cheshire, MA
 
-1 approved inspector
+[Matthew L. Zieminski](https://title5roster.com/inspectors/matthew-l-zieminski-si14478/) (SI #14478, approval expires 2029-06-30)
 
-* [Matthew L. Zieminski](https://title5roster.com/inspectors/matthew-l-zieminski-si14478/) (SI #14478, approval expires 2029-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14478)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14478)
 
 ### Michael S. Kulig
 
-Based in Lee
-
 Lee, MA
 
-1 approved inspector
+[Michael S. Kulig](https://title5roster.com/inspectors/michael-s-kulig-si14676/) (SI #14676, approval expires 2028-06-30)
 
-* [Michael S. Kulig](https://title5roster.com/inspectors/michael-s-kulig-si14676/) (SI #14676, approval expires 2028-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14676)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14676)
 
 ### Ned A. Saviski
 
-Based in Becket
-
 Becket, MA
 
-1 approved inspector
+[Ned A. Saviski](https://title5roster.com/inspectors/ned-a-saviski-si14745/) (SI #14745, approval expires 2029-06-30)
 
-* [Ned A. Saviski](https://title5roster.com/inspectors/ned-a-saviski-si14745/) (SI #14745, approval expires 2029-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14745)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14745)
 
 ### Robert B. Tynan
 
-Based in Pittsfield
-
 Pittsfield, MA
 
-1 approved inspector
+[Robert B. Tynan](https://title5roster.com/inspectors/robert-b-tynan-si13551/) (SI #13551, approval expires 2027-06-30)
 
-* [Robert B. Tynan](https://title5roster.com/inspectors/robert-b-tynan-si13551/) (SI #13551, approval expires 2027-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T13551)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T13551)
 
 ### Sandra B. Martin
 
-Based in Egremont
-
 Egremont, MA
 
-1 approved inspector
+[Sandra B. Martin](https://title5roster.com/inspectors/sandra-b-martin-si3901/) (SI #3901, approval expires 2028-06-30)
 
-* [Sandra B. Martin](https://title5roster.com/inspectors/sandra-b-martin-si3901/) (SI #3901, approval expires 2028-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T3901)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T3901)
 
 ### Scott T. McFarland
 
-Based in Great Barrington
-
 Great Barrington, MA
 
-1 approved inspector
+[Scott T. McFarland](https://title5roster.com/inspectors/scott-t-mcfarland-si4473/) (SI #4473, approval expires 2028-06-30)
 
-* [Scott T. McFarland](https://title5roster.com/inspectors/scott-t-mcfarland-si4473/) (SI #4473, approval expires 2028-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T4473)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T4473)
 
 ### Tucker Wilkinson
 
-Based in Sheffield
-
 Sheffield, MA
 
-1 approved inspector
+[Tucker Wilkinson](https://title5roster.com/inspectors/tucker-wilkinson-si14713/) (SI #14713, approval expires 2029-06-30)
 
-* [Tucker Wilkinson](https://title5roster.com/inspectors/tucker-wilkinson-si14713/) (SI #14713, approval expires 2029-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14713)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14713)
 
 ### Valerie A. Bird
 
-Based in Windsor
-
 Windsor, MA
 
-1 approved inspector
+[Valerie A. Bird](https://title5roster.com/inspectors/valerie-a-bird-si3145/) (SI #3145, approval expires 2028-06-30)
 
-* [Valerie A. Bird](https://title5roster.com/inspectors/valerie-a-bird-si3145/) (SI #3145, approval expires 2028-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T3145)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T3145)
 
 ### Walter Hewins IV
 
-Based in Sheffield
-
 Sheffield, MA (listed as Ashley Falls)
 
-1 approved inspector
+[Walter Hewins IV](https://title5roster.com/inspectors/walter-hewins-iv-si14093/) (SI #14093, approval expires 2029-06-30)
 
-* [Walter Hewins IV](https://title5roster.com/inspectors/walter-hewins-iv-si14093/) (SI #14093, approval expires 2029-06-30)
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14093)
 
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14093)
+From the NEIWPCC list of October 2, 2026, checked October 12, 2026. Confirm an inspector's approval on the [current NEIWPCC list](https://neiwpcc.org/our-programs/wastewater/mass-title-5/listings-of-approved-system-inspectors-and-soil-evaluators/) before hiring. An approval date that has passed may since have been renewed. Google ratings were added separately on December 25, 2026 and are not part of the state list. Are you an inspector? [Claim a listing](https://title5roster.com/list-your-business/).
 
-[All Berkshire County inspectors →](https://title5roster.com/county/berkshire/)
+**Need a Title 5 inspection in Washington?**
 
-[How Title 5 inspections work →](https://title5roster.com/title-5-inspection/) · [Buyer's guide](https://title5roster.com/buyers-guide/) · [Seller's guide](https://title5roster.com/sellers-guide/) · [Cost estimates](https://title5roster.com/title-5-inspection-cost/)
+We connect you with up to 3 nearby MassDEP-approved Title 5 inspectors. They contact you directly.
 
-Data last verified 2026-10-12 against NEIWPCC's list of MassDEP-approved System Inspectors (current 10/2/2026).
+[Get free quotes](https://title5roster.com/quotes/)
 
-## Ready to book a Title 5 inspection in Washington?
+## Common questions
 
-1. Compare the SI numbers above and ask each inspector for availability and a written price.
-2. Check the inspector's approval on [NEIWPCC's list of MassDEP-approved System Inspectors](https://neiwpcc.org/our-programs/wastewater/mass-title-5/listings-of-approved-system-inspectors-and-soil-evaluators/).
-3. Read the [seller's guide](https://title5roster.com/sellers-guide/) or [buyer's guide](https://title5roster.com/buyers-guide/) so you know what the report covers and talk to the Washington Board of Health about local rules.
+### Do all home transfers require a Title 5 inspection?
 
-[See typical costs](https://title5roster.com/title-5-inspection-cost/)
+No. Transfers between spouses, between parents and children, and between full siblings are generally exempt, as is refinancing. See the [Mass.gov exemptions](https://www.mass.gov/guides/buying-or-selling-property-with-a-septic-system) or ask your local Board of Health if you are unsure.
 
+### Who arranges the inspection?
 
-Get free quotes: https://title5roster.com/quotes/ connects you with up to 3 nearby MassDEP-approved Title 5 inspectors. They contact you directly. Free, and no obligation to hire.
+The property owner arranges it. Buyer and seller can agree in writing to change who is responsible. The buyer must receive a copy of the inspection report.
 
-## Frequently asked questions
+## Nearby towns
 
-**Do I need a Title 5 inspection to sell a house in Washington, MA?**
+- [Pittsfield](https://title5roster.com/town/pittsfield-ma/)
+- [Great Barrington](https://title5roster.com/town/great-barrington-ma/)
+- [Sheffield](https://title5roster.com/town/sheffield-ma/)
+- [Otis](https://title5roster.com/town/otis-ma/)
+- [Lenox](https://title5roster.com/town/lenox-ma/)
+- [North Adams](https://title5roster.com/town/north-adams-ma/)
+- [All Berkshire County inspectors](https://title5roster.com/county/berkshire/)
 
-Title 5 generally requires an inspection within 2 years before the sale, or within 6 months after the sale if weather prevents the inspection beforehand, and the report goes to the Washington Board of Health ([Mass.gov](https://www.mass.gov/guides/buying-or-selling-property-with-a-septic-system)). The 3-year window for a system pumped every year applies only to a foreclosure, a levy of execution or a bankruptcy sale. Local bylaws can add rules, so check with the Washington Board of Health.
+## Related guides
 
-**How many approved Title 5 inspectors are in Washington?**
-
-1 MassDEP-approved System Inspector lists a Washington address on NEIWPCC's 10/2/2026 list. 54 more listings are elsewhere in Berkshire County. Inspectors often work across a region, so ask each one about availability and price.
-
-**How much does a Title 5 inspection cost in Washington?**
-
-We don't have town-specific price data. Published 2026 estimates put the inspection alone at $300–$900, and pumping is often extra. MassDEP doesn't regulate fees, so get written prices from two or three approved inspectors. See [sources and what changes the price](https://title5roster.com/title-5-inspection-cost/).
-
-**How do I check that a Title 5 inspector is approved?**
-
-Listings here come from [NEIWPCC's list of MassDEP-approved System Inspectors](https://neiwpcc.org/our-programs/wastewater/mass-title-5/listings-of-approved-system-inspectors-and-soil-evaluators/), and each listing links its source. Check the inspector's name on that list before you hire.
-
-## Which other Berkshire County towns have Title 5 inspector pages?
-
-[Pittsfield](https://title5roster.com/town/pittsfield-ma/) · [Great Barrington](https://title5roster.com/town/great-barrington-ma/) · [Sheffield](https://title5roster.com/town/sheffield-ma/) · [Otis](https://title5roster.com/town/otis-ma/) · [Lenox](https://title5roster.com/town/lenox-ma/) · [North Adams](https://title5roster.com/town/north-adams-ma/)
-
-## Title 5 guides
-
-[All Title 5 guides](https://title5roster.com/guides/) · [Title 5 explained](https://title5roster.com/title-5-inspection/) · [Seller's guide](https://title5roster.com/sellers-guide/) · [Buyer's guide](https://title5roster.com/buyers-guide/) · [Inspection cost](https://title5roster.com/title-5-inspection-cost/)
+- [How a Title 5 inspection works](https://title5roster.com/title-5-inspection/)
+- [Seller's guide to Title 5](https://title5roster.com/sellers-guide/)
+- [Buyer's guide to Title 5](https://title5roster.com/buyers-guide/)

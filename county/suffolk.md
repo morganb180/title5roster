@@ -1,122 +1,109 @@
 ---
-title: "Title 5 Septic Inspectors in Suffolk County, MA"
-description: "All MassDEP-approved Title 5 septic System Inspectors with an address in Suffolk County, Massachusetts, by town."
+title: "Title 5 Inspection in Suffolk County, MA: Inspectors by Town"
+description: "Title 5 septic inspectors in Suffolk County, MA, listed by town: 5 MassDEP-approved inspectors, plus inspection rules and typical costs."
 canonical: https://title5roster.com/county/suffolk/
 ---
 
-[Home](https://title5roster.com/) › [Counties](https://title5roster.com/counties/) › Suffolk County
+[Home](https://title5roster.com/) / [Counties](https://title5roster.com/counties/) / Suffolk County
 
-# Title 5 septic inspectors in Suffolk County, MA
+# Title 5 septic inspection in Suffolk County, MA
 
-**Quick answer:** Title 5 Roster lists 5 MassDEP-approved System Inspectors (5 listings) with an address in 2 towns in Suffolk County, from NEIWPCC's 10/2/2026 list. Inspectors often work across a region. Title 5 generally requires an inspection within 2 years before a sale, or within 6 months after the sale if weather prevents the inspection beforehand, and the report goes to the local Board of Health. The 3-year window for a system pumped every year applies only to a foreclosure, a levy of execution or a bankruptcy sale.
+If you're selling a home with a septic system in Suffolk County, Massachusetts generally requires a Title 5 inspection within 2 years before the sale.
 
-5 approved System Inspectors (5 listings) list an address in 2 Suffolk County towns.
+Updated Dec 31, 2026
 
-Towns: [Boston](https://title5roster.com/town/boston-ma/) (4) · [Chelsea](https://title5roster.com/town/chelsea-ma/) (1)
+## When you need an inspection
 
-**Title 5 homeowner guides:** [All Title 5 guides](https://title5roster.com/guides/) · [Title 5 inspection explained](https://title5roster.com/title-5-inspection/) · [Title 5 inspection cost](https://title5roster.com/title-5-inspection-cost/) · [Seller's guide](https://title5roster.com/sellers-guide/) · [Buyer's guide](https://title5roster.com/buyers-guide/)
+A MassDEP-approved inspector must perform the inspection. If weather prevents it before the sale, you have up to 6 months afterward, provided the seller tells the buyer in writing. The inspector sends the report to the local Board of Health ([Mass.gov](https://www.mass.gov/guides/buying-or-selling-property-with-a-septic-system)).
 
-## Boston
+Local bylaws can add requirements, so check with your town’s Board of Health.
 
-✔ MassDEP-approved System Inspector
+## What an inspection costs
+
+Published 2026 estimates put the inspection itself at $300–$900; pumping is often extra. MassDEP doesn't regulate fees. [See the sources and what affects the price](https://title5roster.com/title-5-inspection-cost/).
+
+## Inspectors by town
+
+Jump to a town:
+
+- [Boston](#boston)
+- [Chelsea](#chelsea)
+
+We list 5 approved inspectors in this county. Inspectors often work across a region, so ask about availability in your town.
+
+### [Boston](https://title5roster.com/town/boston-ma/)
 
 ### Adam Hill
 
 Boston, MA
 
-1 approved inspector
+[Adam Hill](https://title5roster.com/inspectors/adam-hill-si15206/) (SI #15206, approval expires 2029-07-01)
 
-* [Adam Hill](https://title5roster.com/inspectors/adam-hill-si15206/) (SI #15206, approval expires 2029-07-01)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T15206)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T15206)
 
 ### Ethan Mascoop
 
 Boston, MA (listed as West Roxbury)
 
-1 approved inspector
+[Ethan Mascoop](https://title5roster.com/inspectors/ethan-mascoop-si148/) (SI #148, approval expires 2028-06-30)
 
-* [Ethan Mascoop](https://title5roster.com/inspectors/ethan-mascoop-si148/) (SI #148, approval expires 2028-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T148)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T148)
 
 ### Patrick Rutledge
 
 Boston, MA
 
-1 approved inspector
+[Patrick Rutledge](https://title5roster.com/inspectors/patrick-rutledge-si14198/) (SI #14198, approval expires 2027-06-30)
 
-* [Patrick Rutledge](https://title5roster.com/inspectors/patrick-rutledge-si14198/) (SI #14198, approval expires 2027-06-30)
-
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14198)
-
-✔ MassDEP-approved System Inspector
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T14198)
 
 ### Paul Kenny
 
 Boston, MA
 
-1 approved inspector
+[Paul Kenny](https://title5roster.com/inspectors/paul-kenny-si4865/) (SI #4865, approval expires 2028-06-30)
 
-* [Paul Kenny](https://title5roster.com/inspectors/paul-kenny-si4865/) (SI #4865, approval expires 2028-06-30)
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T4865)
 
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T4865)
-
-## Chelsea
-
-✔ MassDEP-approved System Inspector
+### [Chelsea](https://title5roster.com/town/chelsea-ma/)
 
 ### Pierce Louis
 
 Chelsea, MA
 
-1 approved inspector
+[Pierce Louis](https://title5roster.com/inspectors/pierce-louis-si15001/) (SI #15001, approval expires 2028-02-01)
 
-* [Pierce Louis](https://title5roster.com/inspectors/pierce-louis-si15001/) (SI #15001, approval expires 2028-02-01)
+[Claim, correct or remove](https://title5roster.com/list-your-business/?id=T15001)
 
-Source: [NEIWPCC SI list](https://neiwpcc.org/wp-content/uploads/2026/10/SI-Instate-10.2.2026.pdf), retrieved 2026-10-12 · [Claim, correct or remove](https://title5roster.com/list-your-business/?id=T15001)
+From the NEIWPCC list of October 2, 2026, checked October 12, 2026. Confirm an inspector's approval on the [current NEIWPCC list](https://neiwpcc.org/our-programs/wastewater/mass-title-5/listings-of-approved-system-inspectors-and-soil-evaluators/) before hiring. Are you an inspector? [Claim a listing](https://title5roster.com/list-your-business/).
 
-[How Title 5 inspections work →](https://title5roster.com/title-5-inspection/) · [Buyer's guide](https://title5roster.com/buyers-guide/) · [Seller's guide](https://title5roster.com/sellers-guide/) · [Cost estimates](https://title5roster.com/title-5-inspection-cost/)
+**Need a Title 5 inspection in Suffolk County?**
 
-Data last verified 2026-10-12 against NEIWPCC's list of MassDEP-approved System Inspectors (current 10/2/2026).
+We connect you with up to 3 nearby MassDEP-approved Title 5 inspectors. They contact you directly.
 
-## Ready to book a Title 5 inspection in Suffolk County?
+[Get free quotes](https://title5roster.com/quotes/)
 
-1. Compare the SI numbers above and ask each inspector for availability and a written price.
-2. Check the inspector's approval on [NEIWPCC's list of MassDEP-approved System Inspectors](https://neiwpcc.org/our-programs/wastewater/mass-title-5/listings-of-approved-system-inspectors-and-soil-evaluators/).
-3. Read the [seller's guide](https://title5roster.com/sellers-guide/) or [buyer's guide](https://title5roster.com/buyers-guide/) so you know what the report covers.
+## Common questions
 
-[See typical costs](https://title5roster.com/title-5-inspection-cost/)
+### Do all home transfers require a Title 5 inspection?
 
+No. Transfers between spouses, between parents and children, and between full siblings are generally exempt, as is refinancing. See the [Mass.gov exemptions](https://www.mass.gov/guides/buying-or-selling-property-with-a-septic-system) or ask your local Board of Health if you are unsure.
 
-Get free quotes: https://title5roster.com/quotes/ connects you with up to 3 nearby MassDEP-approved Title 5 inspectors. They contact you directly. Free, and no obligation to hire.
+### Who arranges the inspection?
 
-## Frequently asked questions
+The property owner arranges it. Buyer and seller can agree in writing to change who is responsible. The buyer must receive a copy of the inspection report.
 
-**How many approved Title 5 inspectors are in Suffolk County?**
+## Nearby counties
 
-Title 5 Roster lists 5 MassDEP-approved System Inspectors (5 listings) with an address in 2 towns in Suffolk County, from NEIWPCC's 10/2/2026 list. Inspectors often work across a region, so ask each one about availability.
+- [Essex County](https://title5roster.com/county/essex/)
+- [Middlesex County](https://title5roster.com/county/middlesex/)
+- [Norfolk County](https://title5roster.com/county/norfolk/)
+- [Plymouth County](https://title5roster.com/county/plymouth/)
+- [All counties](https://title5roster.com/counties/)
+- [All towns](https://title5roster.com/towns/)
 
-**Do I need a Title 5 inspection to sell a house in Suffolk County?**
+## Related guides
 
-Title 5 generally requires an inspection within 2 years before a sale, or within 6 months after the sale if weather prevents the inspection beforehand, and the report goes to the local Board of Health ([Mass.gov](https://www.mass.gov/guides/buying-or-selling-property-with-a-septic-system)). The 3-year window for a system pumped every year applies only to a foreclosure, a levy of execution or a bankruptcy sale. Local bylaws can add rules, so check with the town's Board of Health.
-
-**Which Suffolk County towns have the most approved inspectors?**
-
-Boston (4 listings); Chelsea (1 listing). Counts are listings with an address in each town on NEIWPCC's list.
-
-**How much does a Title 5 inspection cost in Suffolk County?**
-
-We don't have county-specific price data. Published 2026 estimates put the inspection alone at $300–$900, and pumping is often extra. MassDEP doesn't regulate fees, so get written prices from two or three approved inspectors. See [sources and what changes the price](https://title5roster.com/title-5-inspection-cost/).
-
-## Which counties border Suffolk County, MA?
-
-[Essex County](https://title5roster.com/county/essex/) · [Middlesex County](https://title5roster.com/county/middlesex/) · [Norfolk County](https://title5roster.com/county/norfolk/) · [Plymouth County](https://title5roster.com/county/plymouth/)
-
-## Title 5 guides
-
-[All Title 5 guides](https://title5roster.com/guides/) · [Title 5 explained](https://title5roster.com/title-5-inspection/) · [Seller's guide](https://title5roster.com/sellers-guide/) · [Buyer's guide](https://title5roster.com/buyers-guide/) · [Inspection cost](https://title5roster.com/title-5-inspection-cost/)
+- [How a Title 5 inspection works](https://title5roster.com/title-5-inspection/)
+- [Seller's guide to Title 5](https://title5roster.com/sellers-guide/)
+- [Buyer's guide to Title 5](https://title5roster.com/buyers-guide/)
